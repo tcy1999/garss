@@ -1,160 +1,120 @@
 {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "categories": [
         {
             "category": "AI资讯",
             "articles": [
                 {
-                    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-                    "link": "https://openai.com/business/customer-stories/intuit"
+                    "title": "Expanding AI access for California’s public servants",
+                    "link": "https://openai.com/index/expanding-ai-access-california-government"
                 },
                 {
-                    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-                    "link": "https://huggingface.co/blog/allenai/molmo3"
+                    "title": "Ash: a leading Physical AI model built for the edge",
+                    "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
                 },
                 {
-                    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-                    "link": "https://huggingface.co/blog/qvac/visionpsy2-blog"
+                    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+                    "link": "https://huggingface.co/blog/qwen4"
                 },
                 {
-                    "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
-                    "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/"
+                    "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+                    "link": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/"
                 },
                 {
-                    "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-                    "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/"
+                    "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+                    "link": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/"
                 },
                 {
-                    "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
-                    "link": "https://www.qbitai.com/2026/12/514545.html"
+                    "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
+                    "link": "https://www.qbitai.com/2026/12/515018.html"
                 },
                 {
-                    "title": "魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km",
-                    "link": "https://www.qbitai.com/2026/12/514540.html"
+                    "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
+                    "link": "https://www.qbitai.com/2026/12/514978.html"
                 },
                 {
-                    "title": "上海创智学院：一群学生，从零训出千亿级开源基模",
-                    "link": "https://www.qbitai.com/2026/12/514531.html"
+                    "title": "SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇",
+                    "link": "https://www.qbitai.com/2026/12/514970.html"
                 },
                 {
-                    "title": "太初元碁与北航杭研院共建异构智能计算联合实验室",
-                    "link": "https://www.qbitai.com/2026/12/514527.html"
+                    "title": "面壁智能周树峰：密度定律推动智能从云端走向端侧",
+                    "link": "https://www.qbitai.com/2026/12/514935.html"
                 },
                 {
-                    "title": "多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
-                    "link": "https://www.infoq.cn/article/h6bhTudo7gSSKDCXsqzA?utm_source=rss&utm_medium=article"
-                },
-                {
-                    "title": "企业 AI 的下一场硬仗，在数据层 - 点击查看原文>",
-                    "link": "https://www.infoq.cn/article/48uOux7Pw8YGiXpbBMMl?utm_source=rss&utm_medium=article"
-                },
-                {
-                    "title": "Agent 能不能真正用到机器人上？杭擎智能探索总结",
-                    "link": "https://www.infoq.cn/article/gR8h8g0pDgycSMZLE4MJ?utm_source=rss&utm_medium=article"
-                },
-                {
-                    "title": "亚马逊云科技扩展基于 Arm 平台的 Graviton5 产品组合，推出全新高频版本",
-                    "link": "https://www.infoq.cn/article/9hPjYkxhAahXSootYgil?utm_source=rss&utm_medium=article"
-                },
-                {
-                    "title": "框架的灵活性：利用受控工具编排构建 MCP 服务器",
-                    "link": "https://www.infoq.cn/article/YBiVbbKDeakkZug3Fyts?utm_source=rss&utm_medium=article"
-                },
-                {
-                    "title": "代理成本管理和持续优化 - 点击查看原文>",
-                    "link": "https://www.infoq.cn/article/GCmx8Ib70Hzi3EuYqMug?utm_source=rss&utm_medium=article"
-                },
-                {
-                    "title": "【技术开放麦】不止听见文字，更读懂情绪，国内 SOTA 语音模型 Spark-Audio 1.0 实测",
-                    "link": "https://www.infoq.cn/article/O1WMB5Rbsd11TK8ldIOo?utm_source=rss&utm_medium=article"
-                },
-                {
-                    "title": "代理互操作性的开放协议第1部分：MCP上的代理间通信",
-                    "link": "https://www.infoq.cn/article/tXzbCJiV6t7A3Av7TWTI?utm_source=rss&utm_medium=article"
-                },
-                {
-                    "title": "“真希望谷歌把他们碾碎”：Anthropic、OpenAI的AI限速大戏，大家不买账",
-                    "link": "https://www.infoq.cn/article/4HGKwHHAyGsSEBNufvqk?utm_source=rss&utm_medium=article"
+                    "title": "开源中国D轮融资完成 穿越周期筑牢开发者底座",
+                    "link": "https://www.qbitai.com/2026/12/514932.html"
                 },
                 {
                     "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
-                    "link": "https://www.infoq.cn/article/yHz3ss5dLFha1uGTHLq8?utm_source=rss&utm_medium=article"
+                    "link": "https://www.qbitai.com/2026/12/514926.html"
                 },
                 {
-                    "title": "WorkBuddy 应用生成背后的数据层：腾讯云 PG",
-                    "link": "https://www.infoq.cn/article/bchowKxa8389jb948X23?utm_source=rss&utm_medium=article"
+                    "title": "登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora",
+                    "link": "https://www.qbitai.com/2026/12/514914.html"
                 },
                 {
-                    "title": "Meta TLX：一款支持高级硬件功能的原生 GPU 编译器扩展",
-                    "link": "https://www.infoq.cn/article/EzVZrSvX1WkIVR2FTIML?utm_source=rss&utm_medium=article"
+                    "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
+                    "link": "https://www.qbitai.com/2026/12/514888.html"
                 },
                 {
-                    "title": "re:Invent 2026 世界开发者说 EP 02 | 从 AI 助手到 Agent“上岗”，全球开发者玩到哪一步了？",
-                    "link": "https://www.infoq.cn/video/11xFfeyoXiirD0D3giCX?utm_source=rss&utm_medium=article"
+                    "title": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
+                    "link": "https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr?utm_source=rss&utm_medium=article"
                 },
                 {
-                    "title": "谷歌向 CNCF 捐赠 Agent Substrate 与 gVisor，为大规模 AI 智能体提供安全保障",
-                    "link": "https://www.infoq.cn/article/7KBTOH5BoUymFbTDxA0a?utm_source=rss&utm_medium=article"
+                    "title": "数据治理、AI Agent、系统安全如何协同演进？观测未来大会给出新答案",
+                    "link": "https://www.infoq.cn/article/Quvj2kgAkqTjD2ysWeAm?utm_source=rss&utm_medium=article"
                 },
                 {
-                    "title": "早咖啡 Day 3｜亚马逊云科技 re:Invent 2026，解锁 Agent 时代的数据新底座！",
-                    "link": "https://www.infoq.cn/article/klsMrwyNHVb5O8vcFcR3?utm_source=rss&utm_medium=article"
+                    "title": "超越OpenRouter，百度盯上AI模型交易：不只比价格，还要给供应商算信用账",
+                    "link": "https://www.infoq.cn/article/W0QrZuHl44D7W774UWLw?utm_source=rss&utm_medium=article"
                 },
                 {
-                    "title": "云原生可靠性建设：将可观测性作为多区域容灾切换的控制平面",
-                    "link": "https://www.infoq.cn/article/iDCCbcXv0k9CGS2Qcxp9?utm_source=rss&utm_medium=article"
+                    "title": "从固定编排到自进化蜂群：EvoMap 如何让 Agent 继承经验",
+                    "link": "https://www.infoq.cn/article/sv3K1cqbPgtwBoPfdAyL?utm_source=rss&utm_medium=article"
                 },
                 {
-                    "title": "请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕",
-                    "link": "https://www.infoq.cn/article/QZvDW8rYZpF6NVANor05?utm_source=rss&utm_medium=article"
+                    "title": "Agoda 借助模块化架构将 API 代码评审时长缩短 64%",
+                    "link": "https://www.infoq.cn/article/tUCLKSBhEe0g6vxGgbOp?utm_source=rss&utm_medium=article"
                 },
                 {
-                    "title": "亚马逊云科技发布了一款完全由代理构建的免费 AWS 本地模拟器",
-                    "link": "https://www.infoq.cn/article/ymQ2WvvpstFWS5h0aaWg?utm_source=rss&utm_medium=article"
+                    "title": "谷歌发布 Agent Compute Engine，用于安全运行 AI 智能体",
+                    "link": "https://www.infoq.cn/article/rgfVjeeVZC3SWmwoZyF3?utm_source=rss&utm_medium=article"
                 },
                 {
-                    "title": "使用 Amazon Bedrock AgentCore 优化代理系统提示",
-                    "link": "https://www.infoq.cn/article/6JfK06PfhRoV4f28gTcE?utm_source=rss&utm_medium=article"
+                    "title": "AWS Lambda 提供 GPU 推理，支持 48 个并发调用，共享同一个 GPU 模型",
+                    "link": "https://www.infoq.cn/article/keBc1W1jA3yC3lf48Zt2?utm_source=rss&utm_medium=article"
                 },
                 {
-                    "title": "评估人工智能代理：在亚马逊构建代理系统的现实世界经验教训",
-                    "link": "https://www.infoq.cn/article/WuuSzKik0LMEvECKwoEo?utm_source=rss&utm_medium=article"
+                    "title": "Claude Code 被曝其“不再询问”功能会泄露密钥",
+                    "link": "https://www.infoq.cn/article/OequZ00OwqBQwNlcaJgz?utm_source=rss&utm_medium=article"
                 },
                 {
-                    "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-                    "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/"
+                    "title": "re:Invent 2026 世界开发者说 EP 03 | 海外技术专家看中国 AI：他们关注什么，又有哪些疑问？",
+                    "link": "https://www.infoq.cn/video/iiYfFUQGbbC5XI5LEa2x?utm_source=rss&utm_medium=article"
                 },
                 {
-                    "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-                    "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"
+                    "title": "Grafana 13.3 新增共享仪表板变量和 Notebooks 功能",
+                    "link": "https://www.infoq.cn/article/D0Gdap8SePLfUIJshgRJ?utm_source=rss&utm_medium=article"
                 },
                 {
-                    "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-                    "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
+                    "title": "StartLux-Decision 背后的后训练工程：RSI 实践｜AICon北京",
+                    "link": "https://www.infoq.cn/article/k3hGq2X5wUd0hSqpXJIR?utm_source=rss&utm_medium=article"
                 },
                 {
-                    "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-                    "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/"
+                    "title": "万人奔赴大会的InfoQ技术大会是如何策划的？",
+                    "link": "https://www.infoq.cn/article/WHw8rB5veCS2EWjJO4d0?utm_source=rss&utm_medium=article"
                 },
                 {
-                    "title": "Dew’s new web browser is an Arc alternative with AI agents",
-                    "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/"
+                    "title": "早咖啡 Day 4｜直击 re:Invent 2026，AI 正在重塑底层技术",
+                    "link": "https://www.infoq.cn/article/JDTj4iFwxifPf4rLXsbG?utm_source=rss&utm_medium=article"
                 },
                 {
-                    "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-                    "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/"
+                    "title": "手机能跑的AI，数学奥赛「双金牌」？面壁新模型实测",
+                    "link": "http://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&mid=2247724334&idx=1&sn=3f58b610f073cd31123744433466c98c&chksm=972ffe1c25302ae5ef97d3713c6ec90290078c3c11dd5a05b38c6f4f2078b36bc497d1054de4&scene=0&xtrack=1#rd"
                 },
                 {
-                    "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-                    "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
-                },
-                {
-                    "title": "Motubrain 2.0 全家桶开源，把训练机器人的模型与方法全交给社区",
-                    "link": "http://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&mid=2247724314&idx=1&sn=1a61ee9f4e6299ad3ab0ce9400503871&chksm=97da719bcc15b6b22e32ee2b275d25272854b19e7734c46fc61c94b532f12c3424fb65c0c2d7&scene=0&xtrack=1#rd"
-                },
-                {
-                    "title": "GLM-5.4引爆Loop架构之后，流水线并行瓶颈怎么破？",
-                    "link": "http://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&mid=2247724314&idx=2&sn=dd6c3524f03723b5ce879079cbb5acfb&chksm=97bc845cd15bf2c5b9ae17b60c74f486421809235b38637347baeb00368e8db26e4b146438eb&scene=0&xtrack=1#rd"
+                    "title": "NeurIPS 2026 | 多智能体出错，怎么查？VerifyMAS先核实再归因",
+                    "link": "http://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&mid=2247724334&idx=2&sn=9ad3b27ba69e781db4fae399003a3cec&chksm=9795031bad533f9383ff04f3adfa753f84c7596f678123dfa76d64872ff942063f26160d4881&scene=0&xtrack=1#rd"
                 }
             ]
         },
@@ -162,12 +122,12 @@
             "category": "前端开发",
             "articles": [
                 {
-                    "title": "translate3d() - The translate3d() transform function moves an element in a three-dimensional spa...",
-                    "link": "https://css-tricks.com/almanac/functions/t/translate3d/"
+                    "title": "Strings in text-overflow: A Win for Truncated Text!",
+                    "link": "https://css-tricks.com/css-text-overflow-strings/"
                 },
                 {
-                    "title": "从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践",
-                    "link": "https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html"
+                    "title": "科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI",
+                    "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html"
                 }
             ]
         },
@@ -175,228 +135,336 @@
             "category": "泛科技",
             "articles": [
                 {
-                    "title": "水熊虫如何在无水条件下存活 30 年 - 微生物水熊虫以在极端环境下生存的能力著称，它是已知唯一一种能在太空真空环境生存下来的动物。在缺水或极端温度下，水熊虫能进入被称为 tun 的状态——这是一种假死...",
-                    "link": "https://www.solidot.org/story?sid=86071"
+                    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+                    "link": "https://an.dywa.ng/ecc.html"
                 },
                 {
-                    "title": "DARPA 测试轨道装配和制造 - 上周末发射的 Northrop Grumman CRS-25 商业补给任务搭载了 DARPA 资助的一项化学实验，旨在验证在太空中制造材料的可行性。任务名称是...",
-                    "link": "https://www.solidot.org/story?sid=86070"
+                    "title": "Claude still falls for old jailbreak exploits",
+                    "link": "https://spectrum.ieee.org/anthropic-ipo-security"
                 },
                 {
-                    "title": "美国男性的睾酮水平过去十年略有上升 - 根据最新研究，美国男性体内的睾酮水平过去十年略有上升。研究人员对逾 4400 名成年男性的数据分析后发现，2021-2023 年间 20 岁以上男性的平均总睾酮...",
-                    "link": "https://www.solidot.org/story?sid=86069"
+                    "title": "Into which trinitarian heresy hath ye fallen?",
+                    "link": "https://blesswrong.com"
                 },
                 {
-                    "title": "亚马逊与 Blue Origin 签订 120 次发射合同",
-                    "link": "https://www.solidot.org/story?sid=86068"
+                    "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+                    "link": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/"
                 },
                 {
-                    "title": "中国游戏市场收入今年预计突破 3700 亿",
-                    "link": "https://www.solidot.org/story?sid=86067"
+                    "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+                    "link": "https://cleanyour.tv"
                 },
                 {
-                    "title": "Steam 11 月发行游戏逾半数使用生成式 AI",
-                    "link": "https://www.solidot.org/story?sid=86066"
+                    "title": "Measuring model capabilities for pacing the frontier",
+                    "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
                 },
                 {
-                    "title": "科学家发现能抑制食欲的新物质 - 肥胖已成为全球性的慢性健康挑战，预计到 2035 年将影响全球超过 25% 的人口。尽管 GLP-1 受体激动剂（如司美格鲁肽）等肽类疗法在控制食欲和体重方面展...",
-                    "link": "https://www.solidot.org/story?sid=86065"
+                    "title": "Our next chapter: Thunderbird Technologies Corporation",
+                    "link": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/"
                 },
                 {
-                    "title": "《堡垒之夜》支持 Linux - 受益于 Easy Anti-Cheat (EAC) for Linux v2，《堡垒之夜（Fortnite）》开发商 Epic Games 宣布 Windows...",
-                    "link": "https://www.solidot.org/story?sid=86064"
+                    "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+                    "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys"
                 },
                 {
-                    "title": "OpenAI 基金会拥有 1670 亿美元资产，为美国资产最雄厚的慈善机构",
-                    "link": "https://www.solidot.org/story?sid=86063"
+                    "title": "Open Source Volumetric Capture",
+                    "link": "https://ritmps.github.io/chumps/"
                 },
                 {
-                    "title": "币安律师通过小额比特币支付向黑客递交法庭命令",
-                    "link": "https://www.solidot.org/story?sid=86062"
+                    "title": "C64 3D first person game written in assembly by an LLM",
+                    "link": "https://github.com/needlestack/lest-c64"
                 },
                 {
-                    "title": "NSA 建议立即转向后量子加密 - NSA 发表新闻稿，建议立即加速转向后量子加密技术，否则敏感信息可能面临泄露风险，关键任务系统可能受到干扰。NSA 称，Frontier SI 等公司接触美国政...",
-                    "link": "https://www.solidot.org/story?sid=86060"
+                    "title": "Intellectual Debt After Generative AI",
+                    "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/"
                 },
                 {
-                    "title": "小行星 Bennu 发现含磷化合物 - 研究人员在小行星贝努(Bennu)的样本中发现生命分子的关键组成部分——含磷化合物，为其可能形成过程提供了证据。研究结果表明，这些化合物可能是通过贝努行星体上的...",
-                    "link": "https://www.solidot.org/story?sid=86059"
+                    "title": "The spectrum between coding and vibe coding",
+                    "link": "https://dmitryfrank.com/articles/ai_for_coding_in_2026"
                 },
                 {
-                    "title": "My AI shopping agent failed me on Black Friday",
-                    "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test"
+                    "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
+                    "link": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve"
                 },
                 {
-                    "title": "LinkedIn still has a ton of AI posts",
-                    "link": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase"
+                    "title": "An OS with no threads: The Actor Model",
+                    "link": "https://www.timdbg.com/posts/dbgos-actor-model/"
                 },
                 {
-                    "title": "Aura’s best digital photo frame is cheaper than ever ahead of the holidays",
-                    "link": "https://www.theverge.com/gadgets/1049415/aura-carver-digital-photo-frame-deal-sale"
+                    "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+                    "link": "https://github.com/weavon/weavon"
                 },
                 {
-                    "title": "Xbox’s next Halo game is being built by Fortnite and Call of Duty veterans",
-                    "link": "https://www.theverge.com/news/1049267/activision-next-halo-game-methodical-games-xbox"
+                    "title": "Got PQC? - Comments",
+                    "link": "https://www.gotpqc.com"
                 },
                 {
-                    "title": "YouTube TV’s base plan now costs $89.99 per month after a price hike",
-                    "link": "https://www.theverge.com/streaming/1049530/youtube-tv-price-increase"
+                    "title": "Wax: A User-Friendly Syntax for WebAssembly",
+                    "link": "https://tarides.com/blog/2026-11-26-wax/"
                 },
                 {
-                    "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
-                    "link": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns"
+                    "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
+                    "link": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/"
                 },
                 {
-                    "title": "Flock is laying off 28 percent of its workers after ‘challenging’ year",
-                    "link": "https://www.theverge.com/tech/1049496/flock-is-laying-off-28-percent-of-its-workers-after-challenging-year"
+                    "title": "Post-Quantum GitHub SSH",
+                    "link": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/"
                 },
                 {
-                    "title": "EA shows off first trailer for Iron Man, launching in 2027",
-                    "link": "https://www.theverge.com/games/1048807/ea-marvels-iron-man-reveal-trailer"
+                    "title": "Minimax M4 Benchmarks on Artificial Analysis",
+                    "link": "https://artificialanalysis.ai/models/minimax-m4"
                 },
                 {
-                    "title": "Snap&#8217;s $2,195 augmented reality glasses are here — who wants some Specs?",
-                    "link": "https://www.theverge.com/gadgets/1049387/snap-specs-ar-smart-glasses-shipping"
+                    "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+                    "link": "https://offlaneai.com/"
                 },
                 {
-                    "title": "Metroid Prime 4: Beyond is over half off for Switch 2",
-                    "link": "https://www.theverge.com/gadgets/1049312/metroid-prime-4-switch-2-controller-eufy-security-cam-deal-sale"
+                    "title": "How I almost found the eMudhra d=4 Private Key",
+                    "link": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html"
                 },
                 {
-                    "title": "GTA VI PC port efforts are hitting a wall: Claude token costs",
-                    "link": "https://www.techspot.com/news/114815-gta-vi-pc-port-efforts-hitting-wall-claude.html"
+                    "title": "Acute Effects of Fasting on Cognitive Performance: A Systematic Review",
+                    "link": "https://psycnet.apa.org/fulltext/2026-76741-001.html"
                 },
                 {
-                    "title": "Motorola returns to the flagship phone market with the $1,600 Signature 27",
-                    "link": "https://www.techspot.com/products/smartphones/motorola-signature-27.330979/"
+                    "title": "Icewind Dale - Comments",
+                    "link": "https://www.filfre.net/2026/12/icewind-dale/"
                 },
                 {
-                    "title": "Amazon cracks down on AI toys after tests expose disturbing chatbot responses",
-                    "link": "https://www.techspot.com/news/114810-amazon-cracks-down-ai-toys-after-tests-expose.html"
+                    "title": "HN Jobs Trends - Comments",
+                    "link": "https://hnjobs.mathieularose.com/"
                 },
                 {
-                    "title": "OpenClaw update makes AI agents faster and more token-efficient",
-                    "link": "https://www.techspot.com/downloads/7901-openclaw.html"
+                    "title": "Hafenbaron – an economic simulation in the style of 'Ports of Call'",
+                    "link": "https://amiga-news.de/en/news/AN-2026-12-00023-EN.html"
                 },
                 {
-                    "title": "Keychron takes aim at Logitech's Superstrike with its own analog gaming mouse",
-                    "link": "https://www.techspot.com/news/114800-keychron-takes-aim-logitech-superstrike-own-analog-gaming.html"
+                    "title": "Keeping HTTPS Connections Safe in Chrome",
+                    "link": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
                 },
                 {
-                    "title": "Bezos unveils a free trillion-parameter AI model to show off Amazon's chips",
-                    "link": "https://www.techspot.com/news/114803-bezos-unveils-free-trillion-parameter-ai-model-show.html"
+                    "title": "Avoiding embarrassment is getting expensive",
+                    "link": "https://tornikeo.com/avoiding-embarrassment/"
                 },
                 {
-                    "title": "JVC's new 8K laser projector pushes brightness and longevity to new highs",
-                    "link": "https://www.techspot.com/news/114802-jvc-new-8k-laser-projector-pushes-brightness-longevity.html"
+                    "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+                    "link": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/"
                 },
                 {
-                    "title": "The UK will penalize hospitals, schools, and councils that pay ransomware gangs",
-                    "link": "https://www.techspot.com/news/114809-uk-wants-punish-hospitals-schools-councils-pay-ransomware.html"
+                    "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+                    "link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/"
                 },
                 {
-                    "title": "Flock is cutting over a quarter of its workforce after a year of controversy",
-                    "link": "https://www.techspot.com/news/114805-flock-cutting-more-than-quarter-workforce-after-year.html"
+                    "title": "Bernie Sanders 呼吁对亿万富翁征税",
+                    "link": "https://www.solidot.org/story?sid=86083"
                 },
                 {
-                    "title": "Tech giants and NSA warn that AI advances could expose weaknesses in current encryption",
-                    "link": "https://www.techspot.com/news/114807-tech-giants-nsa-urge-encryption-overhaul-following-undisclosed.html"
+                    "title": "男子在吃了牛排芝士三明治后疑因 AGS 过敏反应死亡",
+                    "link": "https://www.solidot.org/story?sid=86082"
                 },
                 {
-                    "title": "Intel's flagship Nova Lake desktop CPUs could pack up to 52 cores and 288 MB of cache",
-                    "link": "https://www.techspot.com/news/114804-intel-flagship-nova-lake-desktop-cpus-could-pack.html"
+                    "title": "全球暖化增加闪电的频率 - 根据发表在《Earth’s Future》期刊上的一项研究，随着全球暖化闪电的频率可能会增至原来的两倍以上。而闪电会增加火灾、基础设施受损以及人被雷击的风险。研...",
+                    "link": "https://www.solidot.org/story?sid=86081"
                 },
                 {
-                    "title": "After Iran threatens to attack US data centers abroad, Americans suggest targeting their local facilities instead",
-                    "link": "https://www.techspot.com/news/114806-after-iran-threatens-attack-us-data-centers-abroad.html"
+                    "title": "英国 AI 大臣建议英国人开设两个银行账号",
+                    "link": "https://www.solidot.org/story?sid=86080"
                 },
                 {
-                    "title": "Compaq: The Company That Cloned IBM, Then Overtook It",
-                    "link": "https://www.techspot.com/article/2112-compaq/"
+                    "title": "世界最大野生动物通道在加州启用 - 世界最大的野生动物通道周三在加州 Agoura 山启用。该通道为动物提供了一条跨越了 101 公路（U.S. Highway 101）的安全通道，101 公路日...",
+                    "link": "https://www.solidot.org/story?sid=86078"
                 },
                 {
-                    "title": "OpenAI is on track to burn $45 billion this year, 80% more than it planned",
-                    "link": "https://www.techspot.com/news/114799-openai-reportedly-track-burn-45-billion-year-80.html"
+                    "title": "亚马逊限制销售 AI 玩具 - 在多项调查发现 AI 玩具会向儿童提供危险或性暗示信息之后，亚马逊宣布 AI 儿童玩具在其平台上架前需通过 一个旨在增强安全性的预审批要求。AI 玩具商家必须先...",
+                    "link": "https://www.solidot.org/story?sid=86077"
                 },
                 {
-                    "title": "Meta Plans Redesigned Muse Charm for 2027, Sales Top CTO’s Expectations",
-                    "link": "https://www.bloomberg.com/news/articles/2026-12-03/meta-plans-redesigned-muse-charm-for-2027-sales-top-cto-s-expectations"
+                    "title": "Mastodon 5.0 释出 - 去中心化联邦宇宙微博客平台 Mastodon 释出了 v5.0 版本。主要变化包括：UI 调整，核心功能更容易找到，发布器以居中弹窗的形式展现；内容审核工具转移...",
+                    "link": "https://www.solidot.org/story?sid=86076"
                 },
                 {
-                    "title": "Nvidia CEO Says Alice Huang Affair Lasted Till Around Early 2026",
-                    "link": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-ceo-says-alice-huang-affair-lasted-till-around-early-2026"
+                    "title": "比特币币值跌至 5 万美元 - NSA 等机构以及 OpenAI、Anthropic、Google 和微软等公司都在呼吁立即转向后量子加密，引发了公众对目前使用的加密系统存在弱点的担忧，在此背...",
+                    "link": "https://www.solidot.org/story?sid=86075"
                 },
                 {
-                    "title": "Cyber Stocks Soar as Encryption Fears Sink Crypto, Bank Shares",
-                    "link": "https://www.bloomberg.com/news/articles/2026-12-03/cyber-stocks-soar-as-encryption-fears-sink-crypto-bank-shares"
+                    "title": "工信部起草人形机器人人机关系伦理标准 - 工信部发布了关于公开征求《人形机器人 电气安全要求》等 9 项强制性国家标准制修订计划项目意见的公示，其中一个标准是关于人形机器人的伦理设计要求，该标准旨在遏制...",
+                    "link": "https://www.solidot.org/story?sid=86074"
                 },
                 {
-                    "title": "Megaspeed Tried to Hide Some Servers From Nvidia, CEO Huang Says",
-                    "link": "https://www.bloomberg.com/news/articles/2026-12-03/megaspeed-tried-to-hide-some-servers-from-nvidia-ceo-huang-says"
+                    "title": "今年冬季中国气温总体偏高 - 中国气象局说，南方多地近期无明显冷空气，叠加暖湿气流北上，以及多阴雨天气造成夜间不能有效降温等因素，导致南方多地天气回暖。此外，受厄尔尼诺影响，预计今年冬季，中...",
+                    "link": "https://www.solidot.org/story?sid=86073"
                 },
                 {
-                    "title": "Anthropic, Apple Join Call to Overhaul Encryption on AI Risk",
-                    "link": "https://www.bloomberg.com/news/articles/2026-12-03/anthropic-apple-join-call-for-encryption-overhaul-on-ai-threat"
+                    "title": "鬣蜥的一种免疫蛋白能抑制多种蚊媒病毒 - 根据发表在《科学》期刊上的一项研究，蜥体内含有一种此前未知的免疫蛋白能有望抑制多种导致蚊媒疾病的病毒。尽管抗病毒免疫已在哺乳动物中得到广泛研究，但人们对其他动物...",
+                    "link": "https://www.solidot.org/story?sid=86072"
                 },
                 {
-                    "title": "Odd Lots: Ezra Klein on the Greek Tragedy at the Heart of Anthropic",
-                    "link": "https://www.bloomberg.com/news/videos/2026-12-03/odd-lots-ezra-klein-on-the-greek-tragedy-at-the-heart-of-anthropic"
+                    "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+                    "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm"
                 },
                 {
-                    "title": "Meta-Apple Relationship Thawing; Interview with Meta CTO Bosworth and Alan Dye",
-                    "link": "https://www.bloomberg.com/news/articles/2026-12-03/meta-apple-relationship-thawing-interview-with-meta-cto-bosworth-and-alan-dye"
+                    "title": "Drugs aren’t good for everyone",
+                    "link": "https://www.theverge.com/tldr/1050779/dare-for-adults"
                 },
                 {
-                    "title": "Odd Lots: Ezra Klein on Jensen Huang’s Vision for AI Self-Regulation",
-                    "link": "https://www.bloomberg.com/news/videos/2026-12-03/ezra-klein-on-jensen-huang-s-vision-for-ai-regulation-video"
+                    "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
+                    "link": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook"
                 },
                 {
-                    "title": "Warren, Huang Spar Over Past Comments",
-                    "link": "https://www.bloomberg.com/news/videos/2026-12-03/warren-and-huang-spar-over-past-comments-video"
+                    "title": "The Verge’s 2026 holiday gift guide",
+                    "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026"
                 },
                 {
-                    "title": "MiniMax Unveils New AI Model Built to Run on Chinese Chips",
-                    "link": "https://www.bloomberg.com/news/articles/2026-12-03/minimax-unveils-new-ai-model-built-to-run-on-chinese-chips"
+                    "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+                    "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
                 },
                 {
-                    "title": "Bank of America CEO Says Cybersecurity Is Top Priority",
-                    "link": "https://www.bloomberg.com/news/videos/2026-12-03/bank-of-america-ceo-says-cybersecurity-is-top-priority-video"
+                    "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
+                    "link": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale"
                 },
                 {
-                    "title": "Quantum Concerns Rattle Crypto, Prompt Call to Overhaul Encryption",
-                    "link": "https://www.bloomberg.com/news/videos/2026-12-03/quantum-concerns-prompt-call-to-overhaul-encryption-video"
+                    "title": "Sonos adds iPhone home screen widgets to its iOS app",
+                    "link": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets"
                 },
                 {
-                    "title": "Quantum Stocks Soar on Encryption Concerns; Salesforce Falls on Outlook | Stock Movers",
-                    "link": "https://www.bloomberg.com/news/videos/2026-12-03/quantum-stocks-encryption-concern-salesforce-falls-video"
+                    "title": "The director of The Incredibles made a slick sci-fi caper for Netflix",
+                    "link": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix"
                 },
                 {
-                    "title": "Meta Considers Phone-Like Device in Hardware ‘Constellation’ Built Around Muse",
-                    "link": "https://www.bloomberg.com/news/articles/2026-12-03/meta-considers-phone-like-device-in-hardware-constellation-built-around-muse"
+                    "title": "Jensen Huang’s testimony does not compute",
+                    "link": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute"
                 },
                 {
-                    "title": "Sen. Scott: ‘Our National Security Was Jeopardized’",
-                    "link": "https://www.bloomberg.com/news/videos/2026-12-03/sen-scott-our-national-security-was-jeopardized-video"
+                    "title": "The Google Pixel Watch 5 is still nearly 30 percent off following Black Friday",
+                    "link": "https://www.theverge.com/gadgets/1049666/google-pixel-watch-5-jbl-go-4-bluetooth-speaker-deal-sale"
                 },
                 {
-                    "title": "DeepSeek May Limit Open-Source Releases Citing Safety Issues",
-                    "link": "https://www.bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues"
+                    "title": "jiwoochris/artex-global",
+                    "link": "https://github.com/jiwoochris/artex-global"
                 },
                 {
-                    "title": "Nscale Pushes Planned IPO to 2027, Piling Pressure on Finances",
-                    "link": "https://www.bloomberg.com/news/articles/2026-12-03/nscale-pushes-planned-ipo-to-2027-piling-pressure-on-finances"
+                    "title": "Recent Windows 11 updates are sending PCs into boot loops, but Microsoft may not be responsible",
+                    "link": "https://www.techspot.com/news/114828-recent-windows-11-updates-sending-pcs-boot-loops.html"
                 },
                 {
-                    "title": "Nvidia’s Conciliatory Shift Follows Year of Megaspeed Deflection",
-                    "link": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-s-conciliatory-shift-follows-year-of-megaspeed-deflection"
+                    "title": "Nikon's new Z70 camera packs a 41MP APS-C sensor and can shoot at up to 120 FPS",
+                    "link": "https://www.techspot.com/news/114829-nikon-new-z70-camera-packs-41mp-aps-c.html"
                 },
                 {
-                    "title": "Bank of America CEO Moynihan on Buffett's Legacy, AI Safety",
-                    "link": "https://www.bloomberg.com/news/videos/2026-12-03/bofa-ceo-moynihan-on-buffett-s-legacy-ai-safety-video"
+                    "title": "Alien Trilogy: Definitive Edition is coming to consoles and PC in 2027",
+                    "link": "https://www.techspot.com/news/114830-alien-trilogy-definitive-edition-coming-consoles-pc-2027.html"
                 },
                 {
-                    "title": "AI Fears Prompt Joint Call to Overhaul Encryption",
-                    "link": "https://www.bloomberg.com/news/videos/2026-12-03/ai-fears-prompt-joint-call-to-overhaul-encryption-video"
+                    "title": "74% of enterprises have agentic AI in production, and 42% expect to cut headcount because of it",
+                    "link": "https://www.techspot.com/news/114822-74-enterprises-have-agentic-ai-production-42-expect.html"
+                },
+                {
+                    "title": "GameStop's auction of 14,000 gaming collectibles reaches a staggering $100 million",
+                    "link": "https://www.techspot.com/news/114823-gamestop-auction-14000-gaming-collectibles-reaches-staggering-100.html"
+                },
+                {
+                    "title": "Arm CEO Rene Haas lands pay package worth \"hundreds of millions\" after Nvidia approached him to replace Jensen Huang",
+                    "link": "https://www.techspot.com/news/114821-arm-ceo-rene-haas-lands-pay-package-worth.html"
+                },
+                {
+                    "title": "Japanese developer creates deliberately vulnerable website filled with 600 million AI-generated records to mess with hackers",
+                    "link": "https://www.techspot.com/news/114827-japanese-developer-creates-deliberately-vulnerable-website-filled-600.html"
+                },
+                {
+                    "title": "Decommissioned Gaia space telescope delivers the most detailed map of the Milky Way yet",
+                    "link": "https://www.techspot.com/news/114820-decommissioned-gaia-space-telescope-delivers-most-detailed-map.html"
+                },
+                {
+                    "title": "The PlayStation 5 shortage is so bad that Sony is taking pre-orders for refurbished consoles",
+                    "link": "https://www.techspot.com/news/114826-ps5-shortage-bad-sony-taking-pre-orders-refurbished.html"
+                },
+                {
+                    "title": "The Best Phones of 2026, If You Actually Need One",
+                    "link": "https://www.techspot.com/bestof/phones-26-27/"
+                },
+                {
+                    "title": "AMD's CTO says falling PC sales will free up memory for data centers",
+                    "link": "https://www.techspot.com/news/114819-amd-cto-falling-pc-sales-free-up-memory.html"
+                },
+                {
+                    "title": "Nvidia’s Huang to Brief House Intelligence Committee Next Week",
+                    "link": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-s-huang-to-brief-house-intelligence-committee-next-week"
+                },
+                {
+                    "title": "Nvidia Board Probing Huang, Ex-Sales Leader Puri for Violations",
+                    "link": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-board-probing-huang-ex-sales-leader-puri-for-violations"
+                },
+                {
+                    "title": "Expecting Legislation Fighting Chip Smuggling: Kilcrease",
+                    "link": "https://www.bloomberg.com/news/videos/2026-12-04/expecting-legislation-fighting-chip-smuggling-kilcrease-video"
+                },
+                {
+                    "title": "Huang Had Security Clearance Until November, Lawmaker Says",
+                    "link": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-ceo-had-security-clearance-until-november-lawmaker-says"
+                },
+                {
+                    "title": "Inside Our Biggest Tech and Entertainment Stories of 2026: Live Q&A",
+                    "link": "https://www.bloomberg.com/sessions/2026-12-08/live-q-amp-a-inside-our-biggest-tech-and-entertainment-stories-and-what-s-next"
+                },
+                {
+                    "title": "Bitcoin’s Rout Rattles Crypto’s Pioneers, Wall Street Buyers",
+                    "link": "https://www.bloomberg.com/news/videos/2026-12-04/bitcoin-s-rout-rattles-crypto-s-pioneers-wall-street-video"
+                },
+                {
+                    "title": "Emerging Assets End Week on Sour Note as Traders Brace for Fed",
+                    "link": "https://www.bloomberg.com/news/articles/2026-12-04/emerging-market-stocks-slide-as-ai-doubts-grow-ahead-of-us-data"
+                },
+                {
+                    "title": "Netskope CEO on AI’s Impact on the Cybersecurity Sector",
+                    "link": "https://www.bloomberg.com/news/videos/2026-12-04/netskope-ceo-on-ai-s-impact-on-the-cybersecurity-sector-video"
+                },
+                {
+                    "title": "AI Sex Dolls and the Future of Human Intimacy",
+                    "link": "https://www.bloomberg.com/news/videos/2026-12-04/ai-sex-dolls-and-the-future-of-human-intimacy-video"
+                },
+                {
+                    "title": "In the Wreckage of Crypto, a Warning for Wall Street’s Tech Boom",
+                    "link": "https://www.bloomberg.com/news/articles/2026-12-04/in-the-wreckage-of-crypto-a-warning-for-wall-street-s-tech-boom"
+                },
+                {
+                    "title": "Gary Vaynerchuck on His Latest Investment",
+                    "link": "https://www.bloomberg.com/news/videos/2026-12-04/gary-vaynerchuck-on-his-latest-investment-video"
+                },
+                {
+                    "title": "Power On: Meta’s Design Chief on the New Muse Charm",
+                    "link": "https://www.bloomberg.com/news/videos/2026-12-04/power-on-meta-s-design-chief-on-the-new-muse-charm"
+                },
+                {
+                    "title": "EBay Removes $100 Million GameStop Auction Over Policy Violation",
+                    "link": "https://www.bloomberg.com/news/articles/2026-12-04/ebay-to-remove-100-million-gamestop-auction-citing-violation"
+                },
+                {
+                    "title": "Crypto Space Is 'Melting' Due to AI Fears, McGlone Says",
+                    "link": "https://www.bloomberg.com/news/videos/2026-12-04/ai-fears-shake-crypto-oil-extends-declines-video"
+                },
+                {
+                    "title": "Texas Watchdog’s Cyber Outage Is Threatening to Stall Data Center Permits",
+                    "link": "https://www.bloomberg.com/news/articles/2026-12-04/texas-watchdog-s-cyber-outage-is-threatening-to-stall-data-center-permits"
+                },
+                {
+                    "title": "Odd Lots: Electronic Arts Co-Founder on the Zen of Video Games",
+                    "link": "https://www.bloomberg.com/news/videos/2026-12-04/electronic-arts-co-founder-on-the-zen-of-video-games-video"
+                },
+                {
+                    "title": "Jeffrey Cleveland: Jobs Report Like This 'Takes Pressure Out of the Fed'",
+                    "link": "https://www.bloomberg.com/news/videos/2026-12-04/cleveland-jobs-report-takes-pressure-out-of-the-fed-video"
+                },
+                {
+                    "title": "OpenAI Tells Staff to Target Revenue as ‘North Star’ Before IPO",
+                    "link": "https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo"
+                },
+                {
+                    "title": "Xerox Spinoff Conduent Faces Board Seat Bid by Deason Trust",
+                    "link": "https://www.bloomberg.com/news/articles/2026-12-04/conduent-faces-bid-for-board-control-by-darwin-deason-s-trust"
+                },
+                {
+                    "title": "US Jobs Shock, AI Trade Rattles Markets",
+                    "link": "https://www.bloomberg.com/news/videos/2026-12-04/bloomberg-open-interest-12-4-2026-video"
                 }
             ]
         },
@@ -404,232 +472,280 @@
             "category": "理财投资",
             "articles": [
                 {
-                    "title": "红利低波100指数2026年样本调整方案分析",
-                    "link": "http://www.xueqiu.com/6828304753/419628579"
+                    "title": "从AI密码冲击谈谈量子安全与网安重构",
+                    "link": "http://www.xueqiu.com/5332385101/419778600"
                 },
                 {
-                    "title": "随想402 美股交易结构的调整",
-                    "link": "http://www.xueqiu.com/1438190065/419630202"
+                    "title": "最具迷惑性的金矿：品位越高，就越赚钱吗？",
+                    "link": "http://www.xueqiu.com/4570840596/419775792"
                 },
                 {
-                    "title": "内外宏观显著波动，黄金＞铜资产震荡为主",
-                    "link": "http://www.xueqiu.com/1881623904/419670297"
+                    "title": "无人在意的角落，江西锂云母正在衰竭",
+                    "link": "http://www.xueqiu.com/5758306526/419798243"
                 },
                 {
-                    "title": "黄金五十年四次大崩盘复盘：当美联储按下同一个按钮",
-                    "link": "http://www.xueqiu.com/5798578993/419644278"
+                    "title": "A股暴涨暴跌是一种出清！出清了谁？",
+                    "link": "http://xueqiu.com/1843761023/419768629"
                 },
                 {
-                    "title": "6万倍的复利答卷：重温巴菲特的9条原则（12.3）",
-                    "link": "http://www.xueqiu.com/9391624441/419653790"
+                    "title": "股票是投资，也是修心",
+                    "link": "http://www.xueqiu.com/7913104177/419774164"
                 },
                 {
-                    "title": "存储开始分化，明后年还缺什么？",
-                    "link": "http://www.xueqiu.com/5332385101/419627705"
+                    "title": "对中国海洋石油的估值测算",
+                    "link": "http://www.xueqiu.com/7368170779/419865885"
                 },
                 {
-                    "title": "巴菲特享年96岁，希望他给你带来的不是一天的纪念，而是一生的改变",
-                    "link": "http://www.xueqiu.com/1643044849/419643110"
+                    "title": "全天候与风险平价的黄金时代｜给少数人的基金书26",
+                    "link": "http://www.xueqiu.com/3559889031/419832563"
                 },
                 {
-                    "title": "港股的“便宜”，是一个状态；“回归”，需要的是盈利增长和资金意愿，",
-                    "link": "http://www.xueqiu.com/2340719306/419619784"
+                    "title": "生猪价格的形成、传导与预测",
+                    "link": "http://www.xueqiu.com/4932531422/419748022"
                 },
                 {
-                    "title": "比特币暴跌14%逼近5万美元，恐慌指标升至FTX崩盘以来最高，交易员警惕跌向4万美元",
-                    "link": "https://wallstreetcn.com/articles/3787310"
+                    "title": "比特币跌破5万美元后跌势加剧，加密安全担忧、ETF流出及美股科技抛售共同施压市场",
+                    "link": "https://wallstreetcn.com/articles/3787410"
                 },
                 {
-                    "title": "NAND基本面要崩了吗? - 存储行业涨价周期仍在延续，但NAND已经率先出现价格松动，基本面与DRAM的差距正在拉大。 12月3日，伯恩斯坦（Bernstein）全球存储团队发布月度价格追...",
-                    "link": "https://wallstreetcn.com/articles/3787307"
+                    "title": "AI交易再受冲击，芯片股杀跌拖垮纳指，英伟达重挫8%，黄金走V，比特币跌破5万关口",
+                    "link": "https://wallstreetcn.com/articles/3787343"
                 },
                 {
-                    "title": "美国11月ISM服务业创九个月最快增速：订单创近五年最强增长，价格压力缓解",
-                    "link": "https://wallstreetcn.com/articles/3787309"
+                    "title": "英伟达大跌！官宣10-Q报告延迟，称内控存在重大缺陷",
+                    "link": "https://wallstreetcn.com/articles/3787396"
                 },
                 {
-                    "title": "“加密安全”恐慌席卷市场，量子计算大涨，比特币重挫，纳指下跌，黄金涨近3%",
-                    "link": "https://wallstreetcn.com/articles/3787263"
+                    "title": "WHO首次评估大麻致癌风险：吸食大麻被列为2A类致癌物，指向睾丸癌风险",
+                    "link": "https://wallstreetcn.com/articles/3787408"
                 },
                 {
-                    "title": "挑战英伟达！Majestic获超6亿美元AI服务器订单，不用HBM改用LPDDR",
-                    "link": "https://wallstreetcn.com/articles/3787306"
+                    "title": "美股抛售风险外溢：韩国与挪威资产损失首当其冲，全球经济拖累整体可控",
+                    "link": "https://wallstreetcn.com/articles/3787404"
                 },
                 {
-                    "title": "量子加密取得突破！Quantum X借助IBM、IonQ技术验证抗量子攻击方案，盘前暴涨257%！",
-                    "link": "https://wallstreetcn.com/articles/3787304"
+                    "title": "AI大跌之后，城堡证券立场从看空转为中性：AI风险已被市场部分消化",
+                    "link": "https://wallstreetcn.com/articles/3787407"
                 },
                 {
-                    "title": "李斌的难题，也是车圈的难题 - 作者 | 周智宇 过去，蔚来创始人、董事长李斌总是以一个乐观者的面孔对外。即便是在屡次走在“悬崖边”，市场对他充满质疑的时候，他依旧能给予外界一个积极的面貌。...",
-                    "link": "https://wallstreetcn.com/articles/3787305"
+                    "title": "特朗普首席经济顾问：黄仁勋去留由英伟达董事会决定，降息或抑制通胀",
+                    "link": "https://wallstreetcn.com/articles/3787406"
                 },
                 {
-                    "title": "挪瓦咖啡再获近亿元融资，3.9元咖啡争夺存量客流",
-                    "link": "https://wallstreetcn.com/articles/3787301"
+                    "title": "特朗普再挺黄仁勋：没发现任何犯罪，希望听证到此为止，没他英伟达“不复存在”",
+                    "link": "https://wallstreetcn.com/articles/3787405"
                 },
                 {
-                    "title": "DeepSeek公布AI系统性风险管理政策，聚焦网络攻击、生化风险等四大领域",
-                    "link": "https://wallstreetcn.com/articles/3787303"
+                    "title": "韩国股市反弹遭遇“迎头一击”，外资暂停连续六日买入",
+                    "link": "https://wallstreetcn.com/articles/3787398"
                 },
                 {
-                    "title": "花旗展望2027年美股：标普500看至8300点，周期股将接棒、芯片股“最坏时刻已过”",
-                    "link": "https://wallstreetcn.com/articles/3787298"
+                    "title": "AI繁荣背后又添“网络安全税”！高盛警告传统软件、中小银行面临新压力",
+                    "link": "https://wallstreetcn.com/articles/3787399"
                 },
                 {
-                    "title": "AI短剧收紧风暴：带出一场产业链的压力测试",
-                    "link": "https://wallstreetcn.com/articles/3787299"
+                    "title": "甲骨文股价逼近三年半低点！OpenAI增长放缓，客户集中度风险浮现",
+                    "link": "https://wallstreetcn.com/articles/3787402"
                 },
                 {
-                    "title": "特斯拉估值高达195倍，SpaceX若合并会不会“买贵了”？",
-                    "link": "https://wallstreetcn.com/articles/3787294"
+                    "title": "Anthropic和OpenAI最高或面临营收3%的罚款：欧盟拟正式调查AI智能体越界事件",
+                    "link": "https://wallstreetcn.com/articles/3787401"
                 },
                 {
-                    "title": "启源站上月销六万辆，长安新能源增长仍待多品牌接力",
-                    "link": "https://wallstreetcn.com/articles/3787296"
+                    "title": "非农负增长未改下周加息预判、但华尔街下调明年押注！“新美联储通讯社”：就业令人困惑，通胀仍是焦点",
+                    "link": "https://wallstreetcn.com/articles/3787400"
                 },
                 {
-                    "title": "通用加码南美产品投放，中国电动车资源进入全球布局",
-                    "link": "https://wallstreetcn.com/articles/3787295"
+                    "title": "美国12月密歇根消费者信心指数创10个月新高，通胀预期降温，民主党选民情绪改善最明显",
+                    "link": "https://wallstreetcn.com/articles/3787397"
                 },
                 {
-                    "title": "本田将印度制造电动车出口，全球生产布局加快调整",
-                    "link": "https://wallstreetcn.com/articles/3787293"
+                    "title": "美国11月非农远逊预期！就业人数下降0.6万人，前两月合计下修7.8万人，美债收益率走低",
+                    "link": "https://wallstreetcn.com/articles/3787395"
                 },
                 {
-                    "title": "美国11月裁员计划创四年同期新高，AI与经济压力成主要原因",
-                    "link": "https://wallstreetcn.com/articles/3787292"
+                    "title": "赵长江从智界转赴iCAR：“这是一次并不轻松的选择”",
+                    "link": "https://wallstreetcn.com/articles/3787393"
                 },
                 {
-                    "title": "全面追赶星链！亚马逊向蓝色起源加购120次发射任务，瞄准7000颗卫星网络",
-                    "link": "https://wallstreetcn.com/articles/3787291"
+                    "title": "车载AI的“供应链”里，多了一家券商 - 近日华为乾崑生态大会上，国泰海通证券成为鸿蒙座舱的财经类Agent内容提供方。 国泰海通灵犀大模型业务主管熊仁杰近日与华尔街见闻的独家对话中表示，团队此前调研过...",
+                    "link": "https://wallstreetcn.com/articles/3787392"
                 },
                 {
-                    "title": "央行管委：欧央行12月加息25基点可能性很高，明年走势仍难判断",
-                    "link": "https://wallstreetcn.com/articles/3787289"
+                    "title": "这回，中国车主真收到了特斯拉FSD V14，首批涉及十款车型",
+                    "link": "https://wallstreetcn.com/articles/3787391"
                 },
                 {
-                    "title": "美元强势还能持续多久？美联储决议前，外汇市场加紧对冲",
-                    "link": "https://wallstreetcn.com/articles/3787288"
+                    "title": "比特币“二哥”扛不住了！Metaplanet拟出售15%持仓，放弃10万枚囤币目标",
+                    "link": "https://wallstreetcn.com/articles/3787389"
                 },
                 {
-                    "title": "美光：2027年近半资本开支盖厂房，位元供给增速仍只有20%出头",
-                    "link": "https://wallstreetcn.com/articles/3787287"
+                    "title": "花旗解读币圈风暴：量子风险撼动比特币“存储价值”根基，黄金避险吸引力上升",
+                    "link": "https://wallstreetcn.com/articles/3787387"
                 },
                 {
-                    "title": "ChatGPT问世四年: 付费用户破亿比肩苹果微软，季度狂揽100亿美元",
-                    "link": "https://wallstreetcn.com/articles/3787272"
+                    "title": "美股迈向23小时交易，华尔街却没那么热情",
+                    "link": "https://wallstreetcn.com/articles/3787386"
                 },
                 {
-                    "title": "758亿抢60亿额度——美债回购申报量创历史新高，92%被退回",
-                    "link": "https://wallstreetcn.com/articles/3787283"
+                    "title": "12月加息已被充分定价，今晚非农将决定市场如何押注2027年",
+                    "link": "https://wallstreetcn.com/articles/3787385"
                 },
                 {
-                    "title": "AI安全恐慌席卷币圈！比特币重挫11%创两年新低，多头遭遇“集体屠杀”",
-                    "link": "https://wallstreetcn.com/articles/3787285"
+                    "title": "11月暴跌并未充分洗出多头！对冲基金杠杆仍处高位，散户持续抄底",
+                    "link": "https://wallstreetcn.com/articles/3787384"
+                },
+                {
+                    "title": "法国核电再加码！马克龙称数日内宣布新建8座大型反应堆",
+                    "link": "https://wallstreetcn.com/articles/3787383"
+                },
+                {
+                    "title": "米哈游生活模拟游戏《星布谷地》公测，计划明年登陆Switch 2",
+                    "link": "https://wallstreetcn.com/articles/3787382"
+                },
+                {
+                    "title": "美银下调2027年铜价预测4.1%，仍中期看好铜和铀",
+                    "link": "https://wallstreetcn.com/articles/3787380"
+                },
+                {
+                    "title": "美股年末行情可期？Citadel复盘83年历史：标普10次遭遇10月、11月连跌，12月全部收涨",
+                    "link": "https://wallstreetcn.com/articles/3787376"
+                },
+                {
+                    "title": "黑五，第一次来了AI顾客 - 今年感恩节购物大促“黑色星期五”（下称“黑五”），计划购入新雪板的孙佳（化名）没有先去逛店。他给Muse发去一条商品链接，下达了“全网比价”的指令，几家美国户外...",
+                    "link": "https://wallstreetcn.com/articles/3787378"
+                },
+                {
+                    "title": "摩根大通交易台维持战术谨慎：美股反弹会有，但还不会变成可持续上涨",
+                    "link": "https://wallstreetcn.com/articles/3787371"
+                },
+                {
+                    "title": "“AI央行”的兜底不灵了？一笔31亿美元英伟达担保贷款停摆，银团分销了一个月仍未完成",
+                    "link": "https://wallstreetcn.com/articles/3787374"
                 },
                 {
                     "title": "2027见闻历，财经人的桌面必备“神历”",
                     "link": "https://wallstreetcn.com/articles/3782813"
                 },
                 {
-                    "title": "休闲卤味龙头加码佐餐赛道，绝味拟2.64亿元控股廖记棒棒鸡",
-                    "link": "https://wallstreetcn.com/articles/3787282"
+                    "title": "小鹏机器人拟定价超30万元，何小鹏称3-5年利润超汽车业务",
+                    "link": "https://wallstreetcn.com/articles/3787370"
                 },
                 {
-                    "title": "闪迪CEO：NAND现货价下跌不代表需求，大客户不走现货、数据中心才是真正买家",
-                    "link": "https://wallstreetcn.com/articles/3787275"
+                    "title": "OpenAI基金会估值1670亿美元，超越盖茨基金会成美国最大慈善机构",
+                    "link": "https://wallstreetcn.com/articles/3787366"
                 },
                 {
-                    "title": "AI的“达摩克利斯之剑”高悬，加密体系转向后量子密码刻不容缓？",
-                    "link": "https://wallstreetcn.com/articles/3787271"
+                    "title": "A股全天放量调整，创业板跌超4%，白酒逆势大涨，算力硬件齐跌，恒科指跌超1%，MiniMax涨幅收窄至17%",
+                    "link": "https://wallstreetcn.com/articles/3787338"
                 },
                 {
-                    "title": "市盈率崩了30%后，法兴认为美股“史诗级杀估值”接近尾声",
-                    "link": "https://wallstreetcn.com/articles/3787268"
+                    "title": "比特币最难破解的，不是量子密码，而是自己的去中心化",
+                    "link": "https://wallstreetcn.com/articles/3787363"
                 },
                 {
-                    "title": "A股三大股指集体收跌，化工、量子技术爆发，恒指、恒科指齐跌1%，MINIMAX午后暴涨20%",
-                    "link": "https://wallstreetcn.com/articles/3787246"
+                    "title": "铠侠计划回购最高25%公司股份，同步筹备赴美上市",
+                    "link": "https://wallstreetcn.com/articles/3787367"
                 },
                 {
-                    "title": "“比特币是安全的（暂时）”！马斯克回应AI攻破加密算法传闻",
-                    "link": "https://wallstreetcn.com/articles/3787269"
+                    "title": "印度股市，拐点已现？ - 印度经济正重新进入全球投资者的视野。在历经关税冲击、油价高企、AI冲击担忧以及卢比贬值等四重逆风之后，印度的宏观基本面正在改善——无论是与自身历史比较，还是与区...",
+                    "link": "https://wallstreetcn.com/articles/3787360"
                 },
                 {
-                    "title": "AI攻破密码、挖掘漏洞能力跃升，网络安全有望成为大模型落地新场景",
-                    "link": "https://wallstreetcn.com/articles/3787266"
+                    "title": "小包税费调整五个月：Temu、SHEIN、速卖通欧洲生意分化",
+                    "link": "https://wallstreetcn.com/articles/3787365"
                 },
                 {
-                    "title": "股价大涨超20%！MiniMax M4“未发先火”，3D生成能力据称堪比一线",
-                    "link": "https://wallstreetcn.com/articles/3787270"
+                    "title": "短剧监管从严之际，火山引擎整治Seedance API转售乱象",
+                    "link": "https://wallstreetcn.com/articles/3787364"
                 },
                 {
-                    "title": "阿里刘伟光：AI转型当中，没有Coding都是假转型、都是皮毛",
-                    "link": "https://wallstreetcn.com/articles/3787267"
+                    "title": "在“坏账”中找生意，财通证券的另类扩张棋局",
+                    "link": "https://wallstreetcn.com/articles/3787345"
                 },
                 {
-                    "title": "野村眼中未来两年的中国AI：云投资仍然不足、国产替代加速、光通信走向分化",
-                    "link": "https://wallstreetcn.com/articles/3787260"
+                    "title": "如果AI不是第六次技术革命，泡沫破裂还会那么可怕吗？",
+                    "link": "https://wallstreetcn.com/articles/3787362"
                 },
                 {
-                    "title": "德银：DeepSeek在昇腾上推理毛利率或达80%",
-                    "link": "https://wallstreetcn.com/articles/3787259"
+                    "title": "小红书新设门诊公司，医疗健康领域再添动作",
+                    "link": "https://wallstreetcn.com/articles/3787361"
                 },
                 {
-                    "title": "400亿美元大单！马斯克旗下Terafab考虑向ASML采购光刻机",
-                    "link": "https://wallstreetcn.com/articles/3787258"
+                    "title": "AI信仰松动、比特币血崩、加息预期升温，全球市场突然变天",
+                    "link": "https://wallstreetcn.com/articles/3787355"
                 },
                 {
-                    "title": "股神的秘密：巴菲特87%的超额收益不是来自选股",
-                    "link": "https://wallstreetcn.com/articles/3787253"
+                    "title": "营收增长失速！OpenAI 11月年化收入500亿美元，比预期少20%",
+                    "link": "https://wallstreetcn.com/articles/3787342"
                 },
                 {
-                    "title": "奥特曼与马斯克”和好了”？GPT-6进驻Grok Build，网友：促成的人该去俄罗斯、伊朗谈判！",
-                    "link": "https://wallstreetcn.com/articles/3787254"
+                    "title": "今夜非农悬念拉满！华尔街预期降温，特朗普却暗示数据将“前所未见”",
+                    "link": "https://wallstreetcn.com/articles/3787350"
                 },
                 {
-                    "title": "亚马逊云技术大会要点：明年AI迎来“生产拐点”，抢占智能体“控制枢纽”，开源模型重返竞争",
-                    "link": "https://wallstreetcn.com/articles/3787241"
+                    "title": "国泰海通深度整合进行时：国际业务衔枚疾进、公募整合保持“静默”",
+                    "link": "https://wallstreetcn.com/articles/3787351"
                 },
                 {
-                    "title": "高盛：十年期美债收益率重回5%上方，对本轮AI反弹保持谨慎",
-                    "link": "https://wallstreetcn.com/articles/3787251"
+                    "title": "美联储面临终极抉择 ！现在转向，还是眼看美股暴跌33%？",
+                    "link": "https://wallstreetcn.com/articles/3787349"
                 },
                 {
-                    "title": "每个人都将美股类比2018，这对吗？ - 美股近期波动加剧，市场人士纷纷把当前行情与2018年末相提并论。瑞银12月2日发布的美国股票衍生品策略报告认为，两者确有相似之处，但关键风险已经不同。报告标题借...",
-                    "link": "https://wallstreetcn.com/articles/3787237"
+                    "title": "AI编程独角兽Cognition完成新一轮融资，3个月内估值从480亿飙至780亿美元",
+                    "link": "https://wallstreetcn.com/articles/3787344"
                 },
                 {
-                    "title": "最先看空者依旧悲观！高盛再访香港机构，详解当前“存储多空博弈焦点”",
-                    "link": "https://wallstreetcn.com/articles/3787239"
+                    "title": "Anthropic 12月21日纳入纳斯达克100指数，被动买盘超120亿美元",
+                    "link": "https://wallstreetcn.com/articles/3787348"
                 },
                 {
-                    "title": "AI交易未退潮，韩股涨超2%，韩国电力设备股领涨，日经涨1.4%，软银涨逾6%",
-                    "link": "https://wallstreetcn.com/articles/3787247"
+                    "title": "不止于“发电”！美国两党罕见达成共识，万亿级基建投资大幕拉开",
+                    "link": "https://wallstreetcn.com/articles/3787333"
                 },
                 {
-                    "title": "贝莱德智库最新全球投资展望：宏观格局正在演变，三大投资主题浮出水面",
-                    "link": "https://wallstreetcn.com/articles/3787255"
+                    "title": "德银“算命”：AI“见顶之日”是“2028年5月1日”！",
+                    "link": "https://wallstreetcn.com/articles/3787341"
                 },
                 {
-                    "title": "中国11月RatingDog服务业PMI升至51.4，新业务和新出口订单继续保持增长",
-                    "link": "https://wallstreetcn.com/articles/3787242"
+                    "title": "高盛交易台：黄金看跌期权十年来首次贵过看涨，这轮涨的是空头回补",
+                    "link": "https://wallstreetcn.com/articles/3787339"
                 },
                 {
-                    "title": "亚马逊发130亿可转债，科技巨头股权融资规模逼近4860亿美元",
-                    "link": "https://wallstreetcn.com/articles/3787233"
+                    "title": "销售增长11%，维密却决定关掉曾寄予厚望的Adore Me",
+                    "link": "https://wallstreetcn.com/articles/3787346"
                 },
                 {
-                    "title": "高盛：“去全球化陷阱”锁死供给，铜、油短缺时间恐超传统周期",
-                    "link": "https://wallstreetcn.com/articles/3787235"
+                    "title": "首度公开听证！黄仁勋“再战”国会，会后特朗普“态度松动”，Warren提出“拆分英伟达”",
+                    "link": "https://wallstreetcn.com/articles/3787316"
                 },
                 {
-                    "title": "Instinct创始人谈Personal Agent：“手感”比能力重要、越用越信任、坚持免费、成本很快“忽略不计”",
-                    "link": "https://wallstreetcn.com/articles/3787236"
+                    "title": "特斯拉股东大会：从FSD入华、机器人到无人出租车，马斯克说了一切，只有SpaceX除外",
+                    "link": "https://wallstreetcn.com/articles/3787335"
                 },
                 {
-                    "title": "12月11日大限将近，美政府停摆倒计时，伊朗战争成拨款法案最大障碍",
-                    "link": "https://wallstreetcn.com/articles/3787234"
+                    "title": "这一次，币圈为何“这么慌”？1/3的比特币存储在“已公开地址”",
+                    "link": "https://wallstreetcn.com/articles/3787337"
+                },
+                {
+                    "title": "七天反弹20%！韩股进入技术性牛市 - 12月4日周五，韩国综合指数盘中一度上涨2.6% ，韩国股市自11月低点七个交易日内反弹超20%，进入技术性牛市门槛。 AI硬件板块受网络安全需求预期改善提振走...",
+                    "link": "https://wallstreetcn.com/articles/3787336"
+                },
+                {
+                    "title": "MiniMax发布2.74万亿参数旗舰M4：架构优化降低HBM依赖，昇腾950DT上跑出百Token/秒",
+                    "link": "https://wallstreetcn.com/articles/3787314"
+                },
+                {
+                    "title": "比特币“跌倒”，AI和黄金“吃饱” - 周四，受美国国家安全局与多家科技巨头联合呼吁加快向抗量子加密标准迁移影响，比特币遭遇自2022年11月FTX崩盘以来最大单日跌幅，盘中一度重挫约14%至5092...",
+                    "link": "https://wallstreetcn.com/articles/3787329"
+                },
+                {
+                    "title": "伯恩斯坦警示量子威胁：比特币签名机制未来恐遭破解，约600万枚因公钥上链风险最大",
+                    "link": "https://wallstreetcn.com/articles/3787334"
+                },
+                {
+                    "title": "特朗普称沃什来电称赞美国经济与就业，频繁沟通引美联储独立性审视",
+                    "link": "https://wallstreetcn.com/articles/3787328"
                 }
             ]
         },
@@ -637,152 +753,140 @@
             "category": "新闻热点",
             "articles": [
                 {
-                    "title": "独家｜字节Seed首次分享大模型技术思考和路线",
-                    "link": "https://36kr.com/p/4096279477109254?f=rss"
+                    "title": "五一视界EC9发布无本体采集全系列产品，启动地球克隆计划W5阶段｜最前线",
+                    "link": "https://36kr.com/p/4097828190143488?f=rss"
                 },
                 {
-                    "title": "平台红利见顶，出海DTC品牌如何拿回品牌主权？｜超级会氪厅嘉宾金句",
-                    "link": "https://36kr.com/p/4096166005146375?f=rss"
+                    "title": "2026年度36氪项目推荐卓越投资人评选开启！",
+                    "link": "https://36kr.com/p/4097811565167878?f=rss"
                 },
                 {
-                    "title": "圆桌对话：场景为王——具身智能落地文商旅的机遇与困境 | 36氪 2026WISE商业之王大会",
-                    "link": "https://36kr.com/p/4096278396961281?f=rss"
+                    "title": "公测的《星布谷地》，藏着米哈游做一款成一款的秘密",
+                    "link": "https://36kr.com/p/4097746027037956?f=rss"
                 },
                 {
-                    "title": "周大福「做空黄金」赚了13亿 - 作者 |&nbsp;谢芸子 编辑 | 张帆 跌了将近一年后，金价又涨了。 11月27日，伦敦现货黄金单日反弹近2.5%；11月30日，金价盘中再涨1.38%，一...",
-                    "link": "https://36kr.com/p/4096250000261889?f=rss"
+                    "title": "圆桌对话：预见新场景——立足当下落地痛点，共同预见未来可能性 | 36氪 2026WISE商业之王大会",
+                    "link": "https://36kr.com/p/4097733899912192?f=rss"
                 },
                 {
-                    "title": "银河通用机器人首席战略官赵于莉：具身智能大模型 从赛场金牌到产业落地 | 36氪 2026WISE商业之王大会",
-                    "link": "https://36kr.com/p/4096227081356040?f=rss"
+                    "title": "36氪首发丨北大项目孵化，具身智能“大小脑”融合芯片公司完成数亿元天使轮融资",
+                    "link": "https://36kr.com/p/4097308810003457?f=rss"
                 },
                 {
-                    "title": "执惠集团创始人兼董事长，亿星郎宇联合创始人、联席总裁刘照慧：当航天科技走进文商旅 | 36氪 2026WISE商业之王大会",
-                    "link": "https://36kr.com/p/4096192478987010?f=rss"
+                    "title": "不止看资讯，更要看懂市场｜36氪企业全情报社群招募中",
+                    "link": "https://36kr.com/p/4097288074249218?f=rss"
                 },
                 {
-                    "title": "兰台律所高级合伙人何欢《2026中国具身智能产业法律与合规白皮书》发布 | 36氪 2026WISE商业之王大会",
-                    "link": "https://36kr.com/p/4096151882007304?f=rss"
+                    "title": "热门中概股美股盘前普跌，理想汽车跌近3%",
+                    "link": "https://36kr.com/newsflashes/4097920445662213?f=rss"
                 },
                 {
-                    "title": "氪睿研究院执行董事、RET睿意德创始合伙人索珊：技术能力到真实价值，场景的大门如何开启？ | 36氪 2026WISE商业之王大会",
-                    "link": "https://36kr.com/p/4096106461758216?f=rss"
+                    "title": "美股大型科技股盘前跌多涨少，英伟达跌超4%",
+                    "link": "https://36kr.com/newsflashes/4097917105505540?f=rss"
                 },
                 {
-                    "title": "00后对谈：怎么样去黑客松拿奖 | 36氪 2026WISE商业之王大会",
-                    "link": "https://36kr.com/p/4095959994155777?f=rss"
+                    "title": "崔东树：世界新能源车渗透率总体呈现快速提升趋势",
+                    "link": "https://36kr.com/newsflashes/4097879054926850?f=rss"
                 },
                 {
-                    "title": "「天选之炫」华硕天选炫技场-有技就炫，天选上场 | 36氪 2026WISE商业之王大会",
-                    "link": "https://36kr.com/p/4095021042516488?f=rss"
+                    "title": "何立峰会见美国欧亚集团总裁布雷默 - 中共中央政治局委员、国务院副总理何立峰4日下午在人民大会堂会见美国欧亚集团总裁布雷默。何立峰指出，在两国元首的战略引领下，中美建立了基于尊重、公平、对等的建设性...",
+                    "link": "https://36kr.com/newsflashes/4097913102583043?f=rss"
                 },
                 {
-                    "title": "四通股份：拟收购光通信器件公司胜创光电51%股权并取得控制权",
-                    "link": "https://36kr.com/newsflashes/4096504292574464?f=rss"
+                    "title": "东信和平：数字人民币业务营收占比不足1‰",
+                    "link": "https://36kr.com/newsflashes/4097865991226627?f=rss"
                 },
                 {
-                    "title": "热门中概股美股盘前集体走弱，哔哩哔哩跌超2%",
-                    "link": "https://36kr.com/newsflashes/4096499552077064?f=rss"
+                    "title": "上交所向豪威集团下发监管问询函，涉收购镭芯光电99%股权事项",
+                    "link": "https://36kr.com/newsflashes/4097906982208768?f=rss"
                 },
                 {
-                    "title": "美股大型科技股盘前普跌，英伟达跌超4% - 36氪获悉，美股大型科技股盘前普跌，截至发稿，英伟达跌超4%，Meta、亚马逊、微软跌超2%，特斯拉、谷歌跌超1%，苹果跌0.84%，Anthropic涨超2%...",
-                    "link": "https://36kr.com/newsflashes/4096497364632582?f=rss"
+                    "title": "WPS Comate将为珠海航展提供专属攻略助手",
+                    "link": "https://36kr.com/newsflashes/4097864078329092?f=rss"
                 },
                 {
-                    "title": "美国11月企业公布裁员计划增多，但裁员规模仍低于去年同期",
-                    "link": "https://36kr.com/newsflashes/4096478979310849?f=rss"
+                    "title": "天顺风能：实控人兼董事长严俊旭被实施留置",
+                    "link": "https://36kr.com/newsflashes/4097896533656577?f=rss"
                 },
                 {
-                    "title": "Anthropic计划明年初在印度设前沿AI应用实验室",
-                    "link": "https://36kr.com/newsflashes/4096474069746688?f=rss"
+                    "title": "欧洲央行Radev：存在再度加息的切实可能性",
+                    "link": "https://36kr.com/newsflashes/4097858503656705?f=rss"
                 },
                 {
-                    "title": "微亿智造：香港公开发售获2543.07倍认购，最终发售价12.07港元",
-                    "link": "https://36kr.com/newsflashes/4096465560716546?f=rss"
+                    "title": "软控股份：公司因信披不准确等被青岛证监局责令改正，董事长官炳政等被出具警示函",
+                    "link": "https://36kr.com/newsflashes/4097859737715973?f=rss"
                 },
                 {
-                    "title": "漳州发展：子公司拟设合资公司投建漳州核电5、6号机组",
-                    "link": "https://36kr.com/newsflashes/4096460201673984?f=rss"
+                    "title": "广汽集团：11月汽车销量同比下降30.11%，新能源汽车销量增长22.05%",
+                    "link": "https://36kr.com/newsflashes/4097882988676360?f=rss"
                 },
                 {
-                    "title": "得物亮相2026上海体博会：户外品牌营收复合年增长82%",
-                    "link": "https://36kr.com/newsflashes/4096473106498819?f=rss"
+                    "title": "东山精密：子公司苏州维信及盐城维信合计增资1.3亿美元",
+                    "link": "https://36kr.com/newsflashes/4097879586407430?f=rss"
                 },
                 {
-                    "title": "先导基电：子公司签署9.72亿元SOFC金属连接体采购订单",
-                    "link": "https://36kr.com/newsflashes/4096462780007683?f=rss"
+                    "title": "南天信息：公司因会计核算不准确等被云南证监局责令改正并出具警示函",
+                    "link": "https://36kr.com/newsflashes/4097851343946752?f=rss"
                 },
                 {
-                    "title": "5天3板直真科技：股票交易异常波动，公司无国产GPU芯片销售收入",
-                    "link": "https://36kr.com/newsflashes/4096457542910980?f=rss"
+                    "title": "联网问答Agent教育行业版本接入启元机器人生态",
+                    "link": "https://36kr.com/newsflashes/4097869805372418?f=rss"
                 },
                 {
-                    "title": "比特币24小时跌幅扩大至13.65%，跌破5.2万美元",
-                    "link": "https://36kr.com/newsflashes/4096464921937153?f=rss"
+                    "title": "神州数码集团股份有限公司增资约54% - 36氪获悉，天眼查App显示，近日，神州数码集团股份有限公司发生工商变更，注册资本由约6.6亿人民币增至约10.2亿人民币，增幅约54%。神州数码集团股份有限公...",
+                    "link": "https://36kr.com/newsflashes/4097837544703238?f=rss"
                 },
                 {
-                    "title": "Rapidus推迟部分尖端芯片量产时间表",
-                    "link": "https://36kr.com/newsflashes/4096454003229961?f=rss"
+                    "title": "电科网安：公司量子信息安全领域的新业务均尚在布局、培育期",
+                    "link": "https://36kr.com/newsflashes/4097821084222467?f=rss"
                 },
                 {
-                    "title": "美元对冲成本升至八个月新高，市场警惕重磅数据及美联储决议引发剧烈波动",
-                    "link": "https://36kr.com/newsflashes/4096447575672072?f=rss"
+                    "title": "太辰光：收到深圳证监局行政监管措施决定书",
+                    "link": "https://36kr.com/newsflashes/4097820141650944?f=rss"
                 },
                 {
-                    "title": "欧洲央行管委斯图纳拉斯：12月很可能加息25个基点，明年利率路径尚不明朗",
-                    "link": "https://36kr.com/newsflashes/4096442173178888?f=rss"
+                    "title": "日本政府养老金投资基金就是否设立海外办事处展开讨论",
+                    "link": "https://36kr.com/newsflashes/4097809983390979?f=rss"
                 },
                 {
-                    "title": "天孚通信：完成董事会换届选举，选举邹支农为董事长",
-                    "link": "https://36kr.com/newsflashes/4096432087844101?f=rss"
+                    "title": "上交所发布关于沪港通下港股通标的调整的通知",
+                    "link": "https://36kr.com/newsflashes/4097836111594760?f=rss"
                 },
                 {
-                    "title": "永鼎股份：拟15.2亿元转让苏州鼎芯20%股权，预计将增加本年度净利润约33亿元",
-                    "link": "https://36kr.com/newsflashes/4096417868907777?f=rss"
+                    "title": "招商银行：2026年半年度利润每股派现1.043元，合计拟派发现金红利约263.04亿元",
+                    "link": "https://36kr.com/newsflashes/4097831497892867?f=rss"
                 },
                 {
-                    "title": "剑桥科技：拟15.2亿元受让苏州鼎芯20%股权",
-                    "link": "https://36kr.com/newsflashes/4096417121715202?f=rss"
+                    "title": "香港蔡天鳳「烹屍命案」：前夫家三名被告謀殺罪成，判囚終生",
+                    "link": "https://www.bbc.com/zhongwen/articles/crd61xx27y1wo/trad?at_medium=RSS&at_campaign=rss"
                 },
                 {
-                    "title": "上海：在芯片设计制造、创新药研发、通用人工智能等产业链核心环节，开展专利挖掘、全球布局与侵权风险预警",
-                    "link": "https://36kr.com/newsflashes/4096430655784194?f=rss"
+                    "title": "黃之鋒就「勾結外國勢力危害國家安全」十年刑期提上訴",
+                    "link": "https://www.bbc.com/zhongwen/articles/cmgj3wzwwj6vo/trad?at_medium=RSS&at_campaign=rss"
                 },
                 {
-                    "title": "微信推送8.0.81版本更新，正式完成iPhone Duo适配",
-                    "link": "https://36kr.com/newsflashes/4096427180786691?f=rss"
+                    "title": "中國提新規 擬限制人類與機器人建立情感關係",
+                    "link": "https://www.bbc.com/zhongwen/articles/cm1wrzz0lwrvo/trad?at_medium=RSS&at_campaign=rss"
                 },
                 {
-                    "title": "启明星辰：公司AI安全业务仍处于早期发展阶段 相关业务产生的收入占营收比例较小",
-                    "link": "https://36kr.com/newsflashes/4096415294326017?f=rss"
+                    "title": "黃仁勳在聽證會承認「晶片被走私到中國」 - 黃仁勳歷經了三小時激烈的答問。美國總統特朗普在聽證會期間受訪稱仍然支持黃仁勳，但未來幾天「很容易改變主意」。",
+                    "link": "https://www.bbc.com/zhongwen/articles/ckr5g7z3dmljo/trad?at_medium=RSS&at_campaign=rss"
                 },
                 {
-                    "title": "中國微短劇熱潮下的監管風暴：「霸道總裁」、穿越劇等常見套路遭整治",
-                    "link": "https://www.bbc.com/zhongwen/articles/cwm2my7v3j56o/trad?at_medium=RSS&at_campaign=rss"
+                    "title": "今年厄爾尼諾現象史上最強，全球氣溫推至歷史新高",
+                    "link": "https://www.bbc.com/zhongwen/articles/crwy48g1ng9no/trad?at_medium=RSS&at_campaign=rss"
                 },
                 {
-                    "title": "黃仁勳將公開作證 美國議員稱其證詞與英偉達首席律師不一致",
-                    "link": "https://www.bbc.com/zhongwen/articles/c83vg1v73ergo/trad?at_medium=RSS&at_campaign=rss"
+                    "title": "在太空建造AI數據中心：更環保的方案還是高風險的實驗？",
+                    "link": "https://www.bbc.com/zhongwen/articles/cwlylgz180ldo/trad?at_medium=RSS&at_campaign=rss"
                 },
                 {
-                    "title": "朝鮮官媒：金正恩訪問中國天津 - 據朝中社，金正恩參觀了天津城市規劃展覽館，聽取有關城市布局及長遠發展項目的介紹，其後到訪天津古文化街。相關照片爆光。",
-                    "link": "https://www.bbc.com/zhongwen/articles/c9ly4dym2p87o/trad?at_medium=RSS&at_campaign=rss"
+                    "title": "黃仁勳在美國聽證會上說了什麼？ - 輝達（英偉達）執行長黃仁勳因與涉嫌為中國間諜的黃樂交往一事後，首次出席美國參議院公開聽證會。他向國會表示，自己不認為黃樂是間諜，也「從未向她提供任何敏感或機密資...",
+                    "link": "https://www.bbc.com/zhongwen/articles/c64gnw4pm4d0o/trad?at_medium=RSS&at_campaign=rss"
                 },
                 {
-                    "title": "中國男子將一位日本女子推落東京鐵軌，將被控謀殺",
-                    "link": "https://www.bbc.com/zhongwen/articles/cx7v2053zm0eo/trad?at_medium=RSS&at_campaign=rss"
-                },
-                {
-                    "title": "俄羅斯襲烏克蘭多處25人死亡，德國駐基輔大使館受損",
-                    "link": "https://www.bbc.com/zhongwen/articles/cq8j43l3ge3xo/trad?at_medium=RSS&at_campaign=rss"
-                },
-                {
-                    "title": "中餐獲聯合國教科文組織非物質文化遺產地位",
-                    "link": "https://www.bbc.com/zhongwen/articles/cmjwjyw14vyeo/trad?at_medium=RSS&at_campaign=rss"
-                },
-                {
-                    "title": "美國國防部稱中國測試新型太空武器，可擊中衛星",
-                    "link": "https://www.bbc.com/zhongwen/articles/cw3dg0nl3ym0o/trad?at_medium=RSS&at_campaign=rss"
+                    "title": "不只「一孕傻三年」：懷孕重塑母親大腦，影響延續至產後多年",
+                    "link": "https://www.bbc.com/zhongwen/articles/cm20vzqlg18yo/trad?at_medium=RSS&at_campaign=rss"
                 }
             ]
         },
@@ -790,260 +894,280 @@
             "category": "数码产品",
             "articles": [
                 {
-                    "title": "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊",
-                    "link": "https://sspai.com/post/119984"
+                    "title": "本周看什么 | 最近值得一看的 9 部作品",
+                    "link": "https://sspai.com/post/120038"
                 },
                 {
-                    "title": "新玩意 257｜少数派的编辑们最近买了啥？",
-                    "link": "https://sspai.com/post/119988"
+                    "title": "怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本",
+                    "link": "https://sspai.com/post/119145"
                 },
                 {
-                    "title": "Oura Ring 5 体验：一枚替代不了手表的戒指",
-                    "link": "https://sspai.com/post/119957"
+                    "title": "为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器",
+                    "link": "https://sspai.com/post/119956"
                 },
                 {
-                    "title": "EA《钢铁侠》首支官方预告片发布：游戏官宣已 4 年，计划 2027 年上架",
-                    "link": "https://www.ithome.com/1/036/673.htm"
+                    "title": "派早报：微信适配液态玻璃和 iPhone Duo 等",
+                    "link": "https://sspai.com/post/119998"
                 },
                 {
-                    "title": "Epic 喜加一：《Strange Antiquities》游戏免费领，探索神秘文物揭开谜团",
-                    "link": "https://www.ithome.com/1/036/671.htm"
+                    "title": "电脑硬件制造商芝奇官网遭黑客入侵，下载链接被篡改用于分发恶意软件",
+                    "link": "https://www.ithome.com/1/037/326.htm"
                 },
                 {
-                    "title": "英特尔发布 Arc Pro B65 Super 工作站显卡：32GB 显存，最高 2.75GHz",
-                    "link": "https://www.ithome.com/1/036/669.htm"
+                    "title": "三星三折叠手机再进化，Galaxy Z Trifold2 研发提速",
+                    "link": "https://www.ithome.com/1/037/325.htm"
                 },
                 {
-                    "title": "绿联 NAS 私有云官宣接入华为鸿蒙生态，适配 HarmonyOS 6.1.1 (24) 及以上系统",
-                    "link": "https://www.ithome.com/1/036/668.htm"
+                    "title": "Instagram 平台出现间歇性服务故障，用户无法正常发布内容",
+                    "link": "https://www.ithome.com/1/037/324.htm"
                 },
                 {
-                    "title": "单次充电跑了 1002.98 公里，Lucid Gravity 纯电 SUV 刷新吉尼斯世界纪录",
-                    "link": "https://www.ithome.com/1/036/665.htm"
+                    "title": "消息称英特尔 Raptor Lake Next 处理器将与 Nova Lake-S 同场明年 2 月发布",
+                    "link": "https://www.ithome.com/1/037/323.htm"
                 },
                 {
-                    "title": "华为乾崑 11 月安全出行报告发布：辅助驾驶月活用户占比 94.5%，实时累计里程破 185 亿公里",
-                    "link": "https://www.ithome.com/1/036/657.htm"
+                    "title": "谷歌开始面向 Pixel 手机推送 Android 18 Beta 1，代号“daifuku”",
+                    "link": "https://www.ithome.com/1/037/322.htm"
                 },
                 {
-                    "title": "欧盟指控 Meta 未能有效打击诈骗广告，涉嫌违反《数字服务法》",
-                    "link": "https://www.ithome.com/1/036/648.htm"
+                    "title": "微软推出 Copilot Code 预览版：普通人也能为自己 AI 定制专属小工具",
+                    "link": "https://www.ithome.com/1/037/319.htm"
                 },
                 {
-                    "title": "微信安卓版 8.0.81 最新官方内测版下载发布",
-                    "link": "https://www.ithome.com/1/036/647.htm"
+                    "title": "派拉蒙遭黑客窃取 5.9TB 数据，员工认为公司信息保护不当对其发起集体诉讼",
+                    "link": "https://www.ithome.com/1/037/321.htm"
                 },
                 {
-                    "title": "华为 WATCH 6 系列智能手表推 HarmonyOS 7.0.0.115 升级，支持表端接听 / 挂断微信来电",
-                    "link": "https://www.ithome.com/1/036/646.htm"
+                    "title": "微软发布 Win11 26320.10137 等预览版更新：重新推送自动隐藏任务栏功能",
+                    "link": "https://www.ithome.com/1/037/318.htm"
                 },
                 {
-                    "title": "消息称字节跳动旗下头显 PICO Space Pro 由歌尔股份代工",
-                    "link": "https://www.ithome.com/1/036/644.htm"
+                    "title": "黄仁勋证实其婚外情“女主”黄乐曾向英伟达求职，但最终未获录用",
+                    "link": "https://www.ithome.com/1/037/316.htm"
                 },
                 {
-                    "title": "Cloudflare 计划 2027 年全面转向后量子加密，比原计划提前两年",
-                    "link": "https://www.ithome.com/1/036/643.htm"
+                    "title": "拉瑞安新作《神界》设计细节公开：玩家行动将改变整个世界，衬托得《博德之门 3》像线性游戏",
+                    "link": "https://www.ithome.com/1/037/315.htm"
                 },
                 {
-                    "title": "自动锁敌、自动击发、自动毁伤！我国自研新一代智能化枪械亮相航展，网友直呼开挂了",
-                    "link": "https://www.ithome.com/1/036/642.htm"
+                    "title": "国内航线燃油附加费今日起调整：800 公里以上涨 10 元，800 公里及以下不变",
+                    "link": "https://www.ithome.com/1/037/314.htm"
                 },
                 {
-                    "title": "徕卡发布 Q3 43 Monochrom 黑白数码相机：60MP 传感器、43mm 焦段，特别版全球仅 999 台",
-                    "link": "https://www.ithome.com/1/036/641.htm"
+                    "title": "美股科技股现抛售潮，英伟达、AMD、博通、英特尔等芯片股集体跌超 8%",
+                    "link": "https://www.ithome.com/1/037/313.htm"
                 },
                 {
-                    "title": "小米旗舰智能手表开启全渠道预定，预计近期上市",
-                    "link": "https://www.ithome.com/1/036/640.htm"
+                    "title": "英伟达美股跌超 9%，公司预计将推迟提交季度财报 10-Q 文件",
+                    "link": "https://www.ithome.com/1/037/312.htm"
                 },
                 {
-                    "title": "法国总统马克龙：欧洲必须参与 AI 竞争，不能只做中美技术的消费者",
-                    "link": "https://www.ithome.com/1/036/638.htm"
+                    "title": "AI 陪伴机器人走向实体化：中国工厂竞逐“情感陪伴”新市场",
+                    "link": "https://www.ithome.com/1/037/311.htm"
                 },
                 {
-                    "title": "第二届华为乾崑智驾公开赛官宣落幕，累计行驶里程突破 8808 万公里",
-                    "link": "https://www.ithome.com/1/036/636.htm"
+                    "title": "2027 款东风本田英仕派内饰官图公布，12 月 6 日正式上市",
+                    "link": "https://www.ithome.com/1/037/310.htm"
                 },
                 {
-                    "title": "299 美元：Meta 正式推出 Muse Charm AI 随身设备",
-                    "link": "https://www.ithome.com/1/036/635.htm"
+                    "title": "税务部门明确：个人折价出售闲置物品无需缴纳个税",
+                    "link": "https://www.ithome.com/1/037/302.htm"
                 },
                 {
-                    "title": "日本 Epsilon-S 固体运载火箭定档 2027 年 2 月 1 日首飞：两次试验异常后，改用成熟二级发动机",
-                    "link": "https://www.ithome.com/1/036/634.htm"
+                    "title": "1996 年经典游戏《异形三部曲》重制版公布：2027 年登陆全平台，保留原版全部 30 个关卡",
+                    "link": "https://www.ithome.com/1/037/301.htm"
                 },
                 {
-                    "title": "华为鸿蒙 HarmonyOS 7 悄悄给相册加了把锁，新增使用生物识别或密码查看“最近删除”功能",
-                    "link": "https://www.ithome.com/1/036/633.htm"
+                    "title": "一加 Turbo 7 Pro 跑分曝光：搭载骁龙 8 Gen5 处理器，本月发布",
+                    "link": "https://www.ithome.com/1/037/292.htm"
                 },
                 {
-                    "title": "乘联分会：初步统计 11 月全国乘用车市场零售 169.3 万辆，同比下降 24%",
-                    "link": "https://www.ithome.com/1/036/632.htm"
+                    "title": "印度钢铁巨头 JSW 下场造车，结果首款车型 Combat 从平台到零件全来自中国",
+                    "link": "https://www.ithome.com/1/037/291.htm"
                 },
                 {
-                    "title": "OWC 推出 ThunderBay Dual 双盘位雷电 5 RAID 硬盘盒，最高可扩容 64TB",
-                    "link": "https://www.ithome.com/1/036/631.htm"
+                    "title": "农夫山泉：钟睒睒捐赠 100 亿元股份，建设钱塘大学",
+                    "link": "https://www.ithome.com/1/037/290.htm"
                 },
                 {
-                    "title": "阿里速卖通与比亚迪达成出海合作，首站落地英国并上架两款车型",
-                    "link": "https://www.ithome.com/1/036/630.htm"
+                    "title": "马斯克再次点赞中国制造：中国非常了不起，推荐大家去中国看看",
+                    "link": "https://www.ithome.com/1/037/289.htm"
                 },
                 {
-                    "title": "欧盟混动汽车进口配额生效，奇瑞调整 OMODA、JAECOO 德国市场战略",
-                    "link": "https://www.ithome.com/1/036/629.htm"
+                    "title": "华为 5G-A 局域无源物联基站具备预商用能力，迈出规模部署关键一步",
+                    "link": "https://www.ithome.com/1/037/287.htm"
                 },
                 {
-                    "title": "英国宣布禁止公共部门支付勒索软件赎金，中大型企业须强制报告网络安全事件",
-                    "link": "https://www.ithome.com/1/036/627.htm"
+                    "title": "谷歌更新 Gemini Interactions API：会话中动态更新指令，兼顾提示缓存有效性",
+                    "link": "https://www.ithome.com/1/037/286.htm"
                 },
                 {
-                    "title": "消息称 QQ iOS 版底栏已适配液态玻璃：需手动开启，按账号逐步灰度中",
-                    "link": "https://www.ithome.com/1/036/626.htm"
+                    "title": "小米 × 原神全新联动官宣，预计为小米手环 11",
+                    "link": "https://www.ithome.com/1/037/285.htm"
                 },
                 {
-                    "title": "中汽协会：10 月汽车整车进口 2.3 万辆，环比增长 7.8%，同比下降 47.7%",
-                    "link": "https://www.ithome.com/1/036/624.htm"
+                    "title": "腾讯向员工致歉：取消对外部模型额度比例限制，承认前期调研不充分",
+                    "link": "https://www.ithome.com/1/037/284.htm"
                 },
                 {
-                    "title": "苹果公布 2026 年 App Store Awards 获奖作品，5 款应用各具特色",
-                    "link": "https://www.ithome.com/1/036/623.htm"
+                    "title": "消息称奥迪中国持续调整人员：涉及研发、销售和公关等部门，知情人士称补偿方案为“N+4”",
+                    "link": "https://www.ithome.com/1/037/283.htm"
                 },
                 {
-                    "title": "DeepSeek 发布开源 AI 风险管控文件：设三道“防线”，或为未来更强模型设开源门槛",
-                    "link": "https://www.ithome.com/1/036/622.htm"
+                    "title": "小米汽车：2200MPa 小米超强钢已在全系车型量产应用，2400MPa 在路上",
+                    "link": "https://www.ithome.com/1/037/282.htm"
                 },
                 {
-                    "title": "小米 AI 眼镜 Pro 外观曝光：新增眼动识别，有望 12 月 10 日发布",
-                    "link": "https://www.ithome.com/1/036/621.htm"
+                    "title": "英伟达疑遭黑客入侵，INC Ransom 自称已窃取到 650GB 数据",
+                    "link": "https://www.ithome.com/1/037/281.htm"
                 },
                 {
-                    "title": "米哈游：部分人员非法获取《星布谷地》未公开内容并传播，已启动法律程序",
-                    "link": "https://www.ithome.com/1/036/620.htm"
+                    "title": "SK 海力士放弃 450 亿美元 Solidigm 纽约建厂计划，美国出口许可谈判陷入僵局",
+                    "link": "https://www.ithome.com/1/037/280.htm"
                 },
                 {
-                    "title": "MiniMax 旗舰模型 M4 发布：长程编码性能明显提升，适配华为 950DT 及平头哥真武 M890 等国产芯片",
-                    "link": "https://www.ithome.com/1/036/619.htm"
+                    "title": "飞牛 EVO Ultra 四 / 六盘位 NAS 发布：英特尔酷睿 Ultra X7 358H、万兆网口",
+                    "link": "https://www.ithome.com/1/037/279.htm"
                 },
                 {
-                    "title": "国星宇航：联合中国电信完成首次智传网调用太空算力，将词元流上传至卫星",
-                    "link": "https://www.ithome.com/1/036/617.htm"
+                    "title": "华为星跃折叠键盘上架：支持蓝牙 / 星闪多设备连接，1299 元",
+                    "link": "https://www.ithome.com/1/037/277.htm"
                 },
                 {
-                    "title": "欧盟拟出台新规整治调表二手车，车辆里程数据将实现全链条可查",
-                    "link": "https://www.ithome.com/1/036/616.htm"
+                    "title": "广汽充电网络布局已覆盖 31 省 242 城，自营充电桩 33049 根居车企第一",
+                    "link": "https://www.ithome.com/1/037/276.htm"
                 },
                 {
-                    "title": "丰田目标到 2031 财年末削减 8 万亿日元现金储备：提升股东回报与研发支出",
-                    "link": "https://www.ithome.com/1/036/615.htm"
+                    "title": "AMD 发布锐龙芯片组驱动 8.11.26.148：支持 Win11/10，修复 I2C、PSP、PMF 等组件问题",
+                    "link": "https://www.ithome.com/1/037/275.htm"
                 },
                 {
-                    "title": "FromSoftware 新作《GHOSTLIGHTS》被曝 TGA 2026 公布，预计 2027 年底发售",
-                    "link": "https://www.ithome.com/1/036/614.htm"
+                    "title": "雷鸟 32U8B QD-Mini LED 显示器预售：31.5 英寸 4K 160Hz 双模、内置 NPU，3329 元",
+                    "link": "https://www.ithome.com/1/037/274.htm"
                 },
                 {
-                    "title": "华为鸿蒙终端设备数破亿后：HarmonyOS 7.0.0（API 26.0.0）设备量占比跃升至 89.20%",
-                    "link": "https://www.ithome.com/1/036/613.htm"
+                    "title": "影石 Snap 自拍屏全新套装 12 月 8 日上线，兼具补光与手机支架功能",
+                    "link": "https://www.ithome.com/1/037/273.htm"
                 },
                 {
-                    "title": "小马智行获长沙自动驾驶汽车测试号牌，第七代 Robotaxi 开展 L4 级路测",
-                    "link": "https://www.ithome.com/1/036/611.htm"
+                    "title": "JetBrains 宣布 2027 年 2 月 1 日起涨价，中国大陆除外",
+                    "link": "https://www.ithome.com/1/037/272.htm"
                 },
                 {
-                    "title": "《影之刃零》《生化危机：安魂曲》等游戏获奖，2026 年 PlayStation 合作伙伴奖结果揭晓",
-                    "link": "https://www.ithome.com/1/036/610.htm"
+                    "title": "大疆 Osmo Pocket 4P 云台相机探索 / 长续航套装上架，12 月 9 日开售",
+                    "link": "https://www.ithome.com/1/037/271.htm"
                 },
                 {
-                    "title": "我国科学家量化证实全球临床试验资源分布不均，成果登上《自然》",
-                    "link": "https://www.ithome.com/1/036/609.htm"
+                    "title": "Counterpoint：长江存储 NAND 闪存比特出货量位居第三，同比增长约 50%",
+                    "link": "https://www.ithome.com/1/037/270.htm"
                 },
                 {
-                    "title": "技嘉 AORUS Z990 MASTER DUO X 主板亮相：2 内存插槽设计",
-                    "link": "https://www.ithome.com/1/036/608.htm"
+                    "title": "美国多家银行被曝隐私泄露：有人尚未走完开户流程，个人信息就已被发给 Reddit 和 X 广告平台",
+                    "link": "https://www.ithome.com/1/037/268.htm"
                 },
                 {
-                    "title": "国内首起 AI 开发者涉黄获刑案二审宣判：罪名微调、刑期不变",
-                    "link": "https://www.ithome.com/1/036/607.htm"
+                    "title": "安克推出睡眠耳机 Sleep 4：AI 动态掩鼾、侧睡不压耳，首发补贴价 1299 元",
+                    "link": "https://www.ithome.com/1/037/267.htm"
                 },
                 {
-                    "title": "微软承认 Win11 更新引发 Autodesk 云端文件同步异常，Revit 文件可能无法正常打开",
-                    "link": "https://www.ithome.com/1/036/606.htm"
+                    "title": "台积电代工价格涨超 5 倍：英伟达 RTX 5050 芯片成本估算约 39 美元，远超 GTX 1080 Ti",
+                    "link": "https://www.ithome.com/1/037/265.htm"
                 },
                 {
-                    "title": "小米 18 标准版人像样张实拍：双 2 亿徕卡影像，长焦人像拍出氛围感",
-                    "link": "https://www.ithome.com/1/036/605.htm"
+                    "title": "深蓝航天雷霆 RS 发动机单机累计热试车突破 1300 秒，达真实飞行时长 7 倍",
+                    "link": "https://www.ithome.com/1/037/264.htm"
                 },
                 {
-                    "title": "全新智己 LS9 内饰官图公布：30 英寸 6K 全景座舱屏，12 月 10 日亮相",
-                    "link": "https://www.ithome.com/1/036/604.htm"
+                    "title": "940 → 398 元：洒拖 LITE2 擦窗机器人新低，冬季可用不伤玻璃胶条",
+                    "link": "https://www.ithome.com/1/037/262.htm"
                 },
                 {
-                    "title": "Anthropic 将在印度设立前沿 AI 应用实验室，进一步扩大政府、研究机构合作",
-                    "link": "https://www.ithome.com/1/036/602.htm"
+                    "title": "马斯克谈特斯拉 Cybercab 推广难题：乘客会在无人车内做出“难以启齿的事”，且仍存监管限制",
+                    "link": "https://www.ithome.com/1/037/263.htm"
                 },
                 {
-                    "title": "出借账号存风险：微信严打多开、自动回复、虚拟定位等第三方“外挂”软件",
-                    "link": "https://www.ithome.com/1/036/601.htm"
+                    "title": "微信：12 月 10 日起将加强“自媒体”账号信息注册、修改的核验管理",
+                    "link": "https://www.ithome.com/1/037/260.htm"
                 },
                 {
-                    "title": "江铃域虎穿越版皮卡上市：10.58 万元起，配 AT 全地形胎与分时四驱",
-                    "link": "https://www.ithome.com/1/036/600.htm"
+                    "title": "谷歌搜索引擎接入 Gemini 4 Neon，AI Mode 可手动切换模型",
+                    "link": "https://www.ithome.com/1/037/259.htm"
                 },
                 {
-                    "title": "微信鸿蒙版 App 获 8.0.24.45 尝鲜升级，支持将地址发送至车机导航等",
-                    "link": "https://www.ithome.com/1/036/599.htm"
+                    "title": "抖音官方推出 CLI 命令行工具：让 AI 智能体代发作品、替用户评论",
+                    "link": "https://www.ithome.com/1/037/258.htm"
                 },
                 {
-                    "title": "Omdia：2031 年人形机器人出货量将超 112 万台，灵巧手与触觉感知是商用核心瓶颈",
-                    "link": "https://www.ithome.com/1/036/596.htm"
+                    "title": "米哈游推出《绝区零》迷你相机盲盒：1280×720 分辨率，129 元",
+                    "link": "https://www.ithome.com/1/037/249.htm"
                 },
                 {
-                    "title": "谨防上当受骗：菲尔兹奖得主王虹遭冒用身份，北京国际数学研究中心发紧急发声",
-                    "link": "https://www.ithome.com/1/036/597.htm"
+                    "title": "米哈游推出《崩坏：星穹铁道》砂金 · 戏浪机械 / 磁轴键盘，758 元",
+                    "link": "https://www.ithome.com/1/037/242.htm"
                 },
                 {
-                    "title": "亚马逊订购蓝色起源 120 次新格伦火箭发射服务，2029 年起执行",
-                    "link": "https://www.ithome.com/1/036/595.htm"
+                    "title": "“特斯拉辅助驾驶”中国道路实测视频上线官网：首页第一屏展示，FSD 入华在即",
+                    "link": "https://www.ithome.com/1/037/241.htm"
                 },
                 {
-                    "title": "小米预告 AI 眼镜旗舰新品，预计近期发布",
-                    "link": "https://www.ithome.com/1/036/594.htm"
+                    "title": "广汽集团：2026 年 11 月汽车销量 12.56 万辆，同比下降 30.11%",
+                    "link": "https://www.ithome.com/1/037/239.htm"
                 },
                 {
-                    "title": "蔚来澄清“有人在旁烧纸，车子自己逃离”：还没解锁这一能力",
-                    "link": "https://www.ithome.com/1/036/592.htm"
+                    "title": "迄今最详细银河系地图数据公布：28 亿颗天体，距离地球最近黑洞只有 650 光年",
+                    "link": "https://www.ithome.com/1/037/237.htm"
                 },
                 {
-                    "title": "WPS 官宣适配 PICO Space Pro 头显，支持全新「空间演讲」功能",
-                    "link": "https://www.ithome.com/1/036/591.htm"
+                    "title": "12999 元：联想来酷斗战者战 7000P 锐龙版 2026 笔记本开售，搭锐龙 8940HX、RTX 5070",
+                    "link": "https://www.ithome.com/1/037/236.htm"
                 },
                 {
-                    "title": "全自动无人驾驶地铁加速普及：全国 25 城累计开通 71 条，总里程超 2000 公里",
-                    "link": "https://www.ithome.com/1/036/590.htm"
+                    "title": "比亚迪巴西工厂员工规模突破 1 万人，累计下线新能源车 16 万辆",
+                    "link": "https://www.ithome.com/1/037/234.htm"
                 },
                 {
-                    "title": "咪咕否认“话费支付切割”：话费及第三方支付渠道均正常，中国移动产品下线系常规业务优化",
-                    "link": "https://www.ithome.com/1/036/589.htm"
+                    "title": "两颗新星相遇之地：华擎展示幻影电竞 Z990 Nova WiFi 主板",
+                    "link": "https://www.ithome.com/1/037/232.htm"
                 },
                 {
-                    "title": "主动隐私视图技术兴起，预计 2026 年 APV OLED 显示器面板出货量达 1,650 万片",
-                    "link": "https://www.ithome.com/1/036/588.htm"
+                    "title": "字节“扣子”品牌 12 月 11 日起将升级为 TRAE 轻量版，纳入 TRAE 产品与生态体系",
+                    "link": "https://www.ithome.com/1/037/209.htm"
                 },
                 {
-                    "title": "米哈游法务部：“绝区零撤资”网络水军案全链条告破",
-                    "link": "https://www.ithome.com/1/036/587.htm"
+                    "title": "阿里巴巴开放“百慕大”科研大模型系统，为全球科学家提供服务",
+                    "link": "https://www.ithome.com/1/037/190.htm"
                 },
                 {
-                    "title": "“蹭饭”攻略失效：12306 高铁商务座计费改为 100km 起步，12 月 28 日起施行",
-                    "link": "https://www.ithome.com/1/036/585.htm"
+                    "title": "工信部印发汽车“三新”准入管理办法，2027 年 1 月 1 日施行",
+                    "link": "https://www.ithome.com/1/037/181.htm"
                 },
                 {
-                    "title": "全球最轻的大口径机枪：我国 CS / LM23 型 12.7 毫米重型机枪亮相，后坐力“也就像推你一把”",
-                    "link": "https://www.ithome.com/1/036/584.htm"
+                    "title": "金山软件：雷军与求伯君终止投票同意协议，终止后雷军持股约 23.41%",
+                    "link": "https://www.ithome.com/1/037/171.htm"
                 },
                 {
-                    "title": "AI 到底破解了什么？竟让 Anthropic、OpenAI 等八大科技巨头罕见发表联合声明",
-                    "link": "https://www.appinn.com/ai-post-quantum-cryptography/"
+                    "title": "6.4 万元特斯拉 TAD 辅助驾驶面向中国大陆车主分批推送：支持辅助变道与岔道选择，EAP 官网购买入口已下架",
+                    "link": "https://www.ithome.com/1/037/158.htm"
+                },
+                {
+                    "title": "Chrome 开始淘汰旧时代的 HTTPS 加密证书",
+                    "link": "https://www.appinn.com/chrome-distrust-ecdsa-p256-certificates/"
+                },
+                {
+                    "title": "WSM：让 Windows 直接运行 macOS 应用",
+                    "link": "https://www.appinn.com/wsm-macos-apps-on-windows/"
+                },
+                {
+                    "title": "本周赛博领鸡蛋（12.4~12.10）：《奇异古物》《藏身世界各地》",
+                    "link": "https://www.appinn.com/eggs-261204/"
+                },
+                {
+                    "title": "向 PQC 迁移：一行配置，为 Windows 的 SSH 连接启用后量子加密",
+                    "link": "https://www.appinn.com/windows-ssh-post-quantum-cryptography/"
+                },
+                {
+                    "title": "向 PQC 迁移：一行配置，为 macOS 的 SSH 连接启用后量子加密",
+                    "link": "https://www.appinn.com/macos-ssh-post-quantum-cryptography/"
                 }
             ]
         }
